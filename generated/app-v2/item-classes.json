@@ -125,10 +125,10 @@
     "category_id": "Helmet",
     "name": "Helmets"
   },
-  "Shield": {
-    "category": "[Shield]",
+  "TowerShield": {
+    "category": "[TowerShield|Tower Shield]",
     "category_id": "Shield",
-    "name": "Shields"
+    "name": "Tower Shields"
   },
   "SmallRelic": {
     "name": "Small Relics"
@@ -417,7 +417,7 @@
     "category_id": "MiscMapItem",
     "name": "Trial Coins"
   },
-  "DONOTUSE12": {
+  "Any": {
     "name": ""
   },
   "UncutSkillGem_OLD": {
@@ -523,6 +523,16 @@
     "category_id": "IncursionLimb",
     "name": "Transcendent Leg"
   },
+  "Targe": {
+    "category": "[Targe]",
+    "category_id": "Targe",
+    "name": "Targes"
+  },
+  "CrestShield": {
+    "category": "[CrestShield|Crest Shield]",
+    "category_id": "CrestShield",
+    "name": "Crest Shields"
+  },
   "BrequelFruit": {
     "category": "Wombgift",
     "category_id": "BrequelFruit",
@@ -532,5 +542,19 @@
     "category": "Pinnacle Key",
     "category_id": "PinnacleKey",
     "name": "Pinnacle Keys"
+  },
+  "VisualBowArrow": {
+    "name": ""
+  },
+  "VisualCrossbowBolt": {
+    "name": ""
+  },
+  "AssassinCoin": {
+    "category": "[AssassinCoin|Coin]",
+    "category_id": "AssassinCoin",
+    "name": "Coin"
+  },
+  "VisualTrapDetonator": {
+    "name": ""
   }
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T20:57:05.318Z",
+  "generatedAt": "2026-12-12T19:42:10.004Z",
   "groups": [
     {
       "familyId": "family:43ee3d78041e15e1f760",
@@ -6241,8 +6241,8 @@
       ]
     },
     {
-      "familyId": "family:f478b8e42ecb3de1893c",
-      "technicalSignature": "prefix|BleedingDamage|base_bleeding_effect_+%|wand:1>default:0>ulaman_mod:1|",
+      "familyId": "family:f6ec85f939bc2bc242b7",
+      "technicalSignature": "prefix|BleedingDamage+DamageOverTime|damage_over_time_+%|wand:1>default:0>ulaman_mod:1|",
       "displayName": "Erhöhte Magnitude von Bluten, das Ihr verursacht ulaman Schaden Physisch Angriff Beeinträchtigung",
       "generationType": "prefix",
       "tiers": [
@@ -32412,8 +32412,8 @@
       ]
     },
     {
-      "familyId": "family:cd8d2df8787dfaeb886b",
-      "technicalSignature": "prefix|WeaponCasterDamagePrefix|invocation_spell_damage_+%|focus:1>default:0>kurgal_mod:1|",
+      "familyId": "family:9ca7d356477702aaf917",
+      "technicalSignature": "prefix|WeaponCasterDamagePrefix|damage_+%_with_invocated_spells|focus:1>default:0>kurgal_mod:1|",
       "displayName": "Heraufbeschwörte Zauber verursachen erhöhten Schaden kurgal Zauberer",
       "generationType": "prefix",
       "tiers": [
@@ -32489,8 +32489,8 @@
       ]
     },
     {
-      "familyId": "family:aa0f6f3d4553e6999416",
-      "technicalSignature": "prefix|WeaponCasterDamagePrefix|invocation_spell_damage_+%|wand:1>default:0>kurgal_mod:1|",
+      "familyId": "family:cbc34e233f99364a8443",
+      "technicalSignature": "prefix|WeaponCasterDamagePrefix|damage_+%_with_invocated_spells|wand:1>default:0>kurgal_mod:1|",
       "displayName": "Heraufbeschwörte Zauber verursachen erhöhten Schaden kurgal Zauberer",
       "generationType": "prefix",
       "tiers": [
@@ -37024,8 +37024,8 @@
       ]
     },
     {
-      "familyId": "family:e07ad75b254377816de7",
-      "technicalSignature": "prefix|AdditionalTotems|melee_attack_skills_additional_totems_allowed|mace:1>talisman:1>default:0>ulaman_mod:1|",
+      "familyId": "family:ae1c211e629617881717",
+      "technicalSignature": "prefix|AdditionalTotems|additional_melee_attacking_totems_allowed|mace:1>talisman:1>default:0>ulaman_mod:1|",
       "displayName": "Nahkampf-Angriffsfertigkeiten haben zu maximaler Anzahl beschworener Totems ulaman",
       "generationType": "prefix",
       "tiers": [
@@ -40757,8 +40757,8 @@
       ]
     },
     {
-      "familyId": "family:2c1d2e572f38a3467fba",
-      "technicalSignature": "prefix|JewelRadiusLargerRadius|local_jewel_display_radius_change+local_jewel_effect_base_radius|radius_jewel:1>default:0|",
+      "familyId": "family:89f428b0f25ffa978256",
+      "technicalSignature": "prefix|JewelRadiusLargerRadius|local_jewel_display_radius_change+local_jewel_effect_base_radius+local_jewel_small_passive_in_radius_effect_+%|radius_jewel:1>default:0|",
       "displayName": "Wertet Radius zu groß auf local jewel effect base radius []",
       "generationType": "prefix",
       "tiers": [
@@ -40793,14 +40793,22 @@
             }
           ],
           "generationWeights": []
-        },
+        }
+      ]
+    },
+    {
+      "familyId": "family:2c1d2e572f38a3467fba",
+      "technicalSignature": "prefix|JewelRadiusLargerRadius|local_jewel_display_radius_change+local_jewel_effect_base_radius|radius_jewel:1>default:0|",
+      "displayName": "Wertet Radius zu mittel auf local jewel effect base radius []",
+      "generationType": "prefix",
+      "tiers": [
         {
           "modId": "poe2db:1e5cc85f0c4cbffd0017",
           "sourceKey": "JewelRadiusMediumSize",
           "tier": 2,
           "technicalTier": 2,
           "displayTiers": {
-            "Jewel": 2
+            "Jewel": 1
           },
           "displayText": "Wertet Radius zu mittel auf local jewel effect base radius [150]",
           "displayTextDe": "Wertet Radius zu mittel auf local jewel effect base radius [150]",
@@ -40906,8 +40914,8 @@
       ]
     },
     {
-      "familyId": "family:73b3f522474fecc226be",
-      "technicalSignature": "prefix|AdditionalSpellTotem|spell_skills_additional_totems_allowed|focus:1>default:0>ulaman_mod:1|",
+      "familyId": "family:94e4c2add8ad8990e268",
+      "technicalSignature": "prefix|AdditionalSpellTotem|additional_spell_casting_totems_allowed|focus:1>default:0>ulaman_mod:1|",
       "displayName": "Zauberfertigkeiten haben zu maximaler Anzahl beschworener Totems ulaman Zauberer",
       "generationType": "prefix",
       "tiers": [
@@ -58992,8 +59000,8 @@
       ]
     },
     {
-      "familyId": "family:3f2f29867c50424a7145",
-      "technicalSignature": "suffix|StunThresholdfromEnergyShield|stun_threshold_+_from_%_maximum_energy_shield|intjewel:1>default:0|",
+      "familyId": "family:8627a94c842582a2a420",
+      "technicalSignature": "suffix|StunThresholdfromEnergyShield|add_%_maximum_energy_shield_to_stun_threshold|intjewel:1>default:0|",
       "displayName": "Erhaltet zusätzliche Betäubungsschwelle in Höhe von des maximalen Energieschilds",
       "generationType": "suffix",
       "tiers": [
@@ -59032,8 +59040,8 @@
       ]
     },
     {
-      "familyId": "family:f3ec98a8038cad92195d",
-      "technicalSignature": "suffix|AilmentThresholdfromEnergyShield|ailment_threshold_+_from_%_maximum_energy_shield|intjewel:1>default:0|",
+      "familyId": "family:ddbb1bd8378803df777b",
+      "technicalSignature": "suffix|AilmentThresholdfromEnergyShield|add_%_maximum_energy_shield_to_ailment_threshold|intjewel:1>default:0|",
       "displayName": "Erhaltet zusätzliche Schwelle für Beeinträchtigungen in Höhe von des maximalen Energieschilds",
       "generationType": "suffix",
       "tiers": [
@@ -60628,8 +60636,8 @@
       ]
     },
     {
-      "familyId": "family:b769896361e188058b3f",
-      "technicalSignature": "suffix|BleedChanceIncrease|bleed_chance_+%|gloves:1>default:0>ulaman_mod:1|",
+      "familyId": "family:9faece39b7ee1d171cf8",
+      "technicalSignature": "suffix|AggravateBleed+BleedChanceIncrease|base_aggravate_bleeding_on_attack_hit_chance_%|gloves:1>default:0>ulaman_mod:1|",
       "displayName": "Erhöhte Chance, Bluten zu verursachen ulaman",
       "generationType": "suffix",
       "tiers": [
@@ -70910,8 +70918,8 @@
       ]
     },
     {
-      "familyId": "family:3d5369d65d26fcb937a3",
-      "technicalSignature": "suffix|StunThresholdfromEnergyShield|stun_threshold_+_from_%_maximum_energy_shield|int_radius_jewel:1>default:0|",
+      "familyId": "family:e09a1114539f9a30d35f",
+      "technicalSignature": "suffix|StunThresholdfromEnergyShield|add_%_maximum_energy_shield_to_stun_threshold|int_radius_jewel:1>default:0|",
       "displayName": "Kleine Passive Fertigkeiten im Radius gewähren auch Erhaltet zusätzliche Betäubungsschwelle in Höhe von des maximalen Energieschilds",
       "generationType": "suffix",
       "tiers": [
@@ -70950,8 +70958,8 @@
       ]
     },
     {
-      "familyId": "family:8b57bacbf016e0a7de17",
-      "technicalSignature": "suffix|AilmentThresholdfromEnergyShield|ailment_threshold_+_from_%_maximum_energy_shield|int_radius_jewel:1>default:0|",
+      "familyId": "family:d57400ffd6544f7c2eab",
+      "technicalSignature": "suffix|AilmentThresholdfromEnergyShield|add_%_maximum_energy_shield_to_ailment_threshold|int_radius_jewel:1>default:0|",
       "displayName": "Kleine Passive Fertigkeiten im Radius gewähren auch Erhaltet zusätzliche Schwelle für Beeinträchtigungen in Höhe von des maximalen Energieschilds",
       "generationType": "suffix",
       "tiers": [

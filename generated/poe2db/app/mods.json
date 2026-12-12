@@ -9761,8 +9761,8 @@
         },
         {
           "id": "local_maximum_added_physical_damage",
-          "max": 15,
-          "min": 10
+          "max": 14,
+          "min": 9
         }
       ],
       "sourceId": "LocalAddedPhysicalDamageTwoHand2",
@@ -9806,13 +9806,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_physical_damage",
-          "max": 12,
-          "min": 8
+          "max": 11,
+          "min": 7
         },
         {
           "id": "local_maximum_added_physical_damage",
-          "max": 22,
-          "min": 15
+          "max": 21,
+          "min": 14
         }
       ],
       "sourceId": "LocalAddedPhysicalDamageTwoHand3",
@@ -9856,13 +9856,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_physical_damage",
-          "max": 17,
-          "min": 11
+          "max": 16,
+          "min": 10
         },
         {
           "id": "local_maximum_added_physical_damage",
-          "max": 30,
-          "min": 20
+          "max": 28,
+          "min": 18
         }
       ],
       "sourceId": "LocalAddedPhysicalDamageTwoHand4",
@@ -9906,13 +9906,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_physical_damage",
-          "max": 21,
-          "min": 14
+          "max": 20,
+          "min": 13
         },
         {
           "id": "local_maximum_added_physical_damage",
-          "max": 37,
-          "min": 25
+          "max": 34,
+          "min": 23
         }
       ],
       "sourceId": "LocalAddedPhysicalDamageTwoHand5",
@@ -9956,13 +9956,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_physical_damage",
-          "max": 29,
-          "min": 19
+          "max": 27,
+          "min": 17
         },
         {
           "id": "local_maximum_added_physical_damage",
-          "max": 49,
-          "min": 33
+          "max": 45,
+          "min": 30
         }
       ],
       "sourceId": "LocalAddedPhysicalDamageTwoHand6",
@@ -10006,13 +10006,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_physical_damage",
-          "max": 35,
-          "min": 23
+          "max": 32,
+          "min": 21
         },
         {
           "id": "local_maximum_added_physical_damage",
-          "max": 59,
-          "min": 39
+          "max": 54,
+          "min": 36
         }
       ],
       "sourceId": "LocalAddedPhysicalDamageTwoHand7",
@@ -10056,13 +10056,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_physical_damage",
-          "max": 44,
-          "min": 29
+          "max": 41,
+          "min": 27
         },
         {
           "id": "local_maximum_added_physical_damage",
-          "max": 75,
-          "min": 50
+          "max": 69,
+          "min": 46
         }
       ],
       "sourceId": "LocalAddedPhysicalDamageTwoHand8",
@@ -10106,13 +10106,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_physical_damage",
-          "max": 55,
-          "min": 37
+          "max": 51,
+          "min": 34
         },
         {
           "id": "local_maximum_added_physical_damage",
-          "max": 94,
-          "min": 63
+          "max": 86,
+          "min": 58
         }
       ],
       "sourceId": "LocalAddedPhysicalDamageTwoHand9",
@@ -10227,12 +10227,12 @@
         {
           "id": "local_minimum_added_fire_damage",
           "max": 9,
-          "min": 6
+          "min": 5
         },
         {
           "id": "local_maximum_added_fire_damage",
-          "max": 16,
-          "min": 10
+          "max": 15,
+          "min": 9
         }
       ],
       "sourceId": "LocalAddedFireDamageTwoHand2",
@@ -10296,13 +10296,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_fire_damage",
-          "max": 17,
-          "min": 11
+          "max": 16,
+          "min": 10
         },
         {
           "id": "local_maximum_added_fire_damage",
-          "max": 28,
-          "min": 19
+          "max": 26,
+          "min": 17
         }
       ],
       "sourceId": "LocalAddedFireDamageTwoHand3",
@@ -10366,13 +10366,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_fire_damage",
-          "max": 27,
-          "min": 19
+          "max": 25,
+          "min": 17
         },
         {
           "id": "local_maximum_added_fire_damage",
-          "max": 42,
-          "min": 30
+          "max": 39,
+          "min": 27
         }
       ],
       "sourceId": "LocalAddedFireDamageTwoHand4",
@@ -10436,13 +10436,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_fire_damage",
-          "max": 37,
-          "min": 30
+          "max": 34,
+          "min": 27
         },
         {
           "id": "local_maximum_added_fire_damage",
-          "max": 56,
-          "min": 45
+          "max": 52,
+          "min": 41
         }
       ],
       "sourceId": "LocalAddedFireDamageTwoHand5",
@@ -10506,13 +10506,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_fire_damage",
-          "max": 53,
-          "min": 39
+          "max": 49,
+          "min": 36
         },
         {
           "id": "local_maximum_added_fire_damage",
-          "max": 80,
-          "min": 59
+          "max": 74,
+          "min": 54
         }
       ],
       "sourceId": "LocalAddedFireDamageTwoHand6",
@@ -10576,13 +10576,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_fire_damage",
-          "max": 70,
-          "min": 56
+          "max": 64,
+          "min": 51
         },
         {
           "id": "local_maximum_added_fire_damage",
-          "max": 107,
-          "min": 84
+          "max": 98,
+          "min": 77
         }
       ],
       "sourceId": "LocalAddedFireDamageTwoHand7",
@@ -10646,13 +10646,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_fire_damage",
-          "max": 97,
-          "min": 73
+          "max": 89,
+          "min": 67
         },
         {
           "id": "local_maximum_added_fire_damage",
-          "max": 149,
-          "min": 112
+          "max": 137,
+          "min": 102
         }
       ],
       "sourceId": "LocalAddedFireDamageTwoHand8_",
@@ -10716,13 +10716,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_fire_damage",
-          "max": 130,
-          "min": 102
+          "max": 119,
+          "min": 93
         },
         {
           "id": "local_maximum_added_fire_damage",
-          "max": 198,
-          "min": 155
+          "max": 182,
+          "min": 142
         }
       ],
       "sourceId": "LocalAddedFireDamageTwoHand9",
@@ -10786,13 +10786,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_fire_damage",
-          "max": 156,
-          "min": 135
+          "max": 143,
+          "min": 123
         },
         {
           "id": "local_maximum_added_fire_damage",
-          "max": 236,
-          "min": 205
+          "max": 216,
+          "min": 187
         }
       ],
       "sourceId": "LocalAddedFireDamageTwoHand10",
@@ -10931,8 +10931,8 @@
         },
         {
           "id": "local_maximum_added_cold_damage",
-          "max": 14,
-          "min": 9
+          "max": 13,
+          "min": 8
         }
       ],
       "sourceId": "LocalAddedColdDamageTwoHand2",
@@ -10996,13 +10996,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_cold_damage",
-          "max": 14,
-          "min": 10
+          "max": 13,
+          "min": 9
         },
         {
           "id": "local_maximum_added_cold_damage",
-          "max": 23,
-          "min": 15
+          "max": 22,
+          "min": 14
         }
       ],
       "sourceId": "LocalAddedColdDamageTwoHand3",
@@ -11066,13 +11066,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_cold_damage",
-          "max": 23,
-          "min": 16
+          "max": 22,
+          "min": 15
         },
         {
           "id": "local_maximum_added_cold_damage",
-          "max": 35,
-          "min": 25
+          "max": 32,
+          "min": 23
         }
       ],
       "sourceId": "LocalAddedColdDamageTwoHand4",
@@ -11136,13 +11136,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_cold_damage",
-          "max": 30,
-          "min": 25
+          "max": 28,
+          "min": 23
         },
         {
           "id": "local_maximum_added_cold_damage",
-          "max": 46,
-          "min": 38
+          "max": 43,
+          "min": 35
         }
       ],
       "sourceId": "LocalAddedColdDamageTwoHand5",
@@ -11206,13 +11206,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_cold_damage",
-          "max": 43,
-          "min": 32
+          "max": 40,
+          "min": 29
         },
         {
           "id": "local_maximum_added_cold_damage",
-          "max": 66,
-          "min": 49
+          "max": 61,
+          "min": 45
         }
       ],
       "sourceId": "LocalAddedColdDamageTwoHand6",
@@ -11276,13 +11276,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_cold_damage",
-          "max": 57,
-          "min": 46
+          "max": 53,
+          "min": 42
         },
         {
           "id": "local_maximum_added_cold_damage",
-          "max": 88,
-          "min": 70
+          "max": 81,
+          "min": 64
         }
       ],
       "sourceId": "LocalAddedColdDamageTwoHand7",
@@ -11346,13 +11346,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_cold_damage",
-          "max": 80,
-          "min": 60
+          "max": 74,
+          "min": 55
         },
         {
           "id": "local_maximum_added_cold_damage",
-          "max": 121,
-          "min": 92
+          "max": 111,
+          "min": 84
         }
       ],
       "sourceId": "LocalAddedColdDamageTwoHand8",
@@ -11416,13 +11416,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_cold_damage",
-          "max": 107,
-          "min": 84
+          "max": 98,
+          "min": 77
         },
         {
           "id": "local_maximum_added_cold_damage",
-          "max": 161,
-          "min": 126
+          "max": 148,
+          "min": 115
         }
       ],
       "sourceId": "LocalAddedColdDamageTwoHand9",
@@ -11486,13 +11486,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_cold_damage",
-          "max": 124,
-          "min": 112
+          "max": 114,
+          "min": 102
         },
         {
           "id": "local_maximum_added_cold_damage",
-          "max": 189,
-          "min": 168
+          "max": 173,
+          "min": 154
         }
       ],
       "sourceId": "LocalAddedColdDamageTwoHand10",
@@ -11562,7 +11562,7 @@
         {
           "id": "local_maximum_added_lightning_damage",
           "max": 10,
-          "min": 7
+          "min": 6
         }
       ],
       "sourceId": "LocalAddedLightningDamageTwoHand1_",
@@ -11631,8 +11631,8 @@
         },
         {
           "id": "local_maximum_added_lightning_damage",
-          "max": 27,
-          "min": 19
+          "max": 25,
+          "min": 17
         }
       ],
       "sourceId": "LocalAddedLightningDamageTwoHand2",
@@ -11701,8 +11701,8 @@
         },
         {
           "id": "local_maximum_added_lightning_damage",
-          "max": 43,
-          "min": 31
+          "max": 40,
+          "min": 28
         }
       ],
       "sourceId": "LocalAddedLightningDamageTwoHand3",
@@ -11771,8 +11771,8 @@
         },
         {
           "id": "local_maximum_added_lightning_damage",
-          "max": 76,
-          "min": 53
+          "max": 70,
+          "min": 48
         }
       ],
       "sourceId": "LocalAddedLightningDamageTwoHand4",
@@ -11841,8 +11841,8 @@
         },
         {
           "id": "local_maximum_added_lightning_damage",
-          "max": 88,
-          "min": 80
+          "max": 81,
+          "min": 73
         }
       ],
       "sourceId": "LocalAddedLightningDamageTwoHand5",
@@ -11911,8 +11911,8 @@
         },
         {
           "id": "local_maximum_added_lightning_damage",
-          "max": 122,
-          "min": 93
+          "max": 112,
+          "min": 85
         }
       ],
       "sourceId": "LocalAddedLightningDamageTwoHand6",
@@ -11981,8 +11981,8 @@
         },
         {
           "id": "local_maximum_added_lightning_damage",
-          "max": 162,
-          "min": 128
+          "max": 149,
+          "min": 117
         }
       ],
       "sourceId": "LocalAddedLightningDamageTwoHand7",
@@ -12046,13 +12046,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_lightning_damage",
-          "max": 13,
+          "max": 12,
           "min": 1
         },
         {
           "id": "local_maximum_added_lightning_damage",
-          "max": 231,
-          "min": 168
+          "max": 212,
+          "min": 154
         }
       ],
       "sourceId": "LocalAddedLightningDamageTwoHand8",
@@ -12116,13 +12116,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_lightning_damage",
-          "max": 16,
+          "max": 15,
           "min": 1
         },
         {
           "id": "local_maximum_added_lightning_damage",
-          "max": 300,
-          "min": 239
+          "max": 275,
+          "min": 219
         }
       ],
       "sourceId": "LocalAddedLightningDamageTwoHand9",
@@ -12186,13 +12186,13 @@
       "technicalStats": [
         {
           "id": "local_minimum_added_lightning_damage",
-          "max": 19,
+          "max": 18,
           "min": 1
         },
         {
           "id": "local_maximum_added_lightning_damage",
-          "max": 358,
-          "min": 310
+          "max": 328,
+          "min": 283
         }
       ],
       "sourceId": "LocalAddedLightningDamageTwoHand10",
@@ -19591,7 +19591,7 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 16,
+          "max": 15,
           "min": 13
         }
       ],
@@ -19636,8 +19636,8 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 20,
-          "min": 17
+          "max": 18,
+          "min": 16
         }
       ],
       "sourceId": "IncreasedCastSpeed3",
@@ -19681,8 +19681,8 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 24,
-          "min": 21
+          "max": 21,
+          "min": 19
         }
       ],
       "sourceId": "IncreasedCastSpeed4",
@@ -19726,8 +19726,8 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 28,
-          "min": 25
+          "max": 24,
+          "min": 22
         }
       ],
       "sourceId": "IncreasedCastSpeed5",
@@ -19771,8 +19771,8 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 32,
-          "min": 29
+          "max": 27,
+          "min": 25
         }
       ],
       "sourceId": "IncreasedCastSpeed6",
@@ -19816,8 +19816,8 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 35,
-          "min": 33
+          "max": 30,
+          "min": 28
         }
       ],
       "sourceId": "IncreasedCastSpeed7",
@@ -26532,7 +26532,7 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 19,
+          "max": 18,
           "min": 14
         }
       ],
@@ -26573,8 +26573,8 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 25,
-          "min": 20
+          "max": 23,
+          "min": 19
         }
       ],
       "sourceId": "IncreasedCastSpeedTwoHand2",
@@ -26614,8 +26614,8 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 31,
-          "min": 26
+          "max": 28,
+          "min": 24
         }
       ],
       "sourceId": "IncreasedCastSpeedTwoHand3",
@@ -26655,8 +26655,8 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 37,
-          "min": 32
+          "max": 33,
+          "min": 29
         }
       ],
       "sourceId": "IncreasedCastSpeedTwoHand4",
@@ -26696,8 +26696,8 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 43,
-          "min": 38
+          "max": 37,
+          "min": 34
         }
       ],
       "sourceId": "IncreasedCastSpeedTwoHand5",
@@ -26737,8 +26737,8 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 49,
-          "min": 44
+          "max": 42,
+          "min": 38
         }
       ],
       "sourceId": "IncreasedCastSpeedTwoHand6",
@@ -26778,8 +26778,8 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 52,
-          "min": 50
+          "max": 48,
+          "min": 43
         }
       ],
       "sourceId": "IncreasedCastSpeedTwoHand7",
@@ -32451,7 +32451,7 @@
       "technicalStats": [
         {
           "id": "base_maximum_life",
-          "max": 69,
+          "max": 79,
           "min": 60
         }
       ],
@@ -32520,8 +32520,8 @@
       "technicalStats": [
         {
           "id": "base_maximum_life",
-          "max": 84,
-          "min": 70
+          "max": 99,
+          "min": 80
         }
       ],
       "sourceId": "IncreasedLife6",
@@ -32589,8 +32589,8 @@
       "technicalStats": [
         {
           "id": "base_maximum_life",
-          "max": 99,
-          "min": 85
+          "max": 119,
+          "min": 100
         }
       ],
       "sourceId": "IncreasedLife7",
@@ -32658,8 +32658,8 @@
       "technicalStats": [
         {
           "id": "base_maximum_life",
-          "max": 119,
-          "min": 100
+          "max": 139,
+          "min": 120
         }
       ],
       "sourceId": "IncreasedLife8",
@@ -32727,8 +32727,8 @@
       "technicalStats": [
         {
           "id": "base_maximum_life",
-          "max": 149,
-          "min": 120
+          "max": 159,
+          "min": 140
         }
       ],
       "sourceId": "IncreasedLife9",
@@ -32792,8 +32792,8 @@
       "technicalStats": [
         {
           "id": "base_maximum_life",
-          "max": 174,
-          "min": 150
+          "max": 179,
+          "min": 160
         }
       ],
       "sourceId": "IncreasedLife10",
@@ -32845,8 +32845,8 @@
       "technicalStats": [
         {
           "id": "base_maximum_life",
-          "max": 189,
-          "min": 175
+          "max": 199,
+          "min": 180
         }
       ],
       "sourceId": "IncreasedLife11",
@@ -32890,8 +32890,8 @@
       "technicalStats": [
         {
           "id": "base_maximum_life",
-          "max": 199,
-          "min": 190
+          "max": 224,
+          "min": 200
         }
       ],
       "sourceId": "IncreasedLife12",
@@ -32931,8 +32931,8 @@
       "technicalStats": [
         {
           "id": "base_maximum_life",
-          "max": 214,
-          "min": 200
+          "max": 250,
+          "min": 225
         }
       ],
       "sourceId": "IncreasedLife13",
@@ -58782,7 +58782,7 @@
       "technicalStats": [
         {
           "id": "base_projectile_speed_+%",
-          "max": 33,
+          "max": 30,
           "min": 26
         }
       ],
@@ -58823,8 +58823,8 @@
       "technicalStats": [
         {
           "id": "base_projectile_speed_+%",
-          "max": 41,
-          "min": 34
+          "max": 35,
+          "min": 31
         }
       ],
       "sourceId": "ProjectileSpeed4",
@@ -58864,8 +58864,8 @@
       "technicalStats": [
         {
           "id": "base_projectile_speed_+%",
-          "max": 46,
-          "min": 42
+          "max": 40,
+          "min": 36
         }
       ],
       "sourceId": "ProjectileSpeed5",
@@ -58946,7 +58946,7 @@
       "technicalStats": [
         {
           "id": "damage_+%_with_bow_skills",
-          "max": 30,
+          "max": 25,
           "min": 21
         }
       ],
@@ -58987,8 +58987,8 @@
       "technicalStats": [
         {
           "id": "damage_+%_with_bow_skills",
-          "max": 36,
-          "min": 31
+          "max": 30,
+          "min": 26
         }
       ],
       "sourceId": "DamageWithBows3",
@@ -59028,8 +59028,8 @@
       "technicalStats": [
         {
           "id": "damage_+%_with_bow_skills",
-          "max": 42,
-          "min": 37
+          "max": 35,
+          "min": 31
         }
       ],
       "sourceId": "DamageWithBows4",
@@ -59069,8 +59069,8 @@
       "technicalStats": [
         {
           "id": "damage_+%_with_bow_skills",
-          "max": 50,
-          "min": 43
+          "max": 40,
+          "min": 36
         }
       ],
       "sourceId": "DamageWithBows5",
@@ -59110,8 +59110,8 @@
       "technicalStats": [
         {
           "id": "damage_+%_with_bow_skills",
-          "max": 59,
-          "min": 51
+          "max": 45,
+          "min": 41
         }
       ],
       "sourceId": "DamageWithBows6",
@@ -61658,8 +61658,8 @@
       "technicalStats": [
         {
           "id": "spell_damage_+%",
-          "max": 7,
-          "min": 3
+          "max": 14,
+          "min": 9
         }
       ],
       "sourceId": "SpellDamage1",
@@ -61699,8 +61699,8 @@
       "technicalStats": [
         {
           "id": "spell_damage_+%",
-          "max": 12,
-          "min": 8
+          "max": 20,
+          "min": 15
         }
       ],
       "sourceId": "SpellDamage2",
@@ -61740,8 +61740,8 @@
       "technicalStats": [
         {
           "id": "spell_damage_+%",
-          "max": 17,
-          "min": 13
+          "max": 26,
+          "min": 21
         }
       ],
       "sourceId": "SpellDamage3",
@@ -61781,8 +61781,8 @@
       "technicalStats": [
         {
           "id": "spell_damage_+%",
-          "max": 22,
-          "min": 18
+          "max": 32,
+          "min": 27
         }
       ],
       "sourceId": "SpellDamage4",
@@ -61822,8 +61822,8 @@
       "technicalStats": [
         {
           "id": "spell_damage_+%",
-          "max": 26,
-          "min": 23
+          "max": 38,
+          "min": 33
         }
       ],
       "sourceId": "SpellDamage5",
@@ -61863,8 +61863,8 @@
       "technicalStats": [
         {
           "id": "spell_damage_+%",
-          "max": 30,
-          "min": 27
+          "max": 45,
+          "min": 39
         }
       ],
       "sourceId": "SpellDamage6",
@@ -62498,7 +62498,7 @@
       "technicalStats": [
         {
           "id": "critical_strike_chance_+%",
-          "max": 38,
+          "max": 40,
           "min": 35
         }
       ],
@@ -63035,7 +63035,7 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 15,
+          "max": 14,
           "min": 13
         }
       ],
@@ -63080,8 +63080,8 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 18,
-          "min": 16
+          "max": 16,
+          "min": 15
         }
       ],
       "sourceId": "CastSpeedJewellery3",
@@ -63125,8 +63125,8 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 21,
-          "min": 19
+          "max": 18,
+          "min": 17
         }
       ],
       "sourceId": "CastSpeedJewellery4",
@@ -63170,8 +63170,8 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 24,
-          "min": 22
+          "max": 20,
+          "min": 19
         }
       ],
       "sourceId": "CastSpeedJewellery5",
@@ -63215,8 +63215,8 @@
       "technicalStats": [
         {
           "id": "base_cast_speed_+%",
-          "max": 28,
-          "min": 25
+          "max": 24,
+          "min": 21
         }
       ],
       "sourceId": "CastSpeedJewellery6",
@@ -63661,8 +63661,8 @@
       "technicalStats": [
         {
           "id": "fire_damage_+%",
-          "max": 7,
-          "min": 3
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "FireDamagePercent1",
@@ -63702,8 +63702,8 @@
       "technicalStats": [
         {
           "id": "fire_damage_+%",
-          "max": 12,
-          "min": 8
+          "max": 17,
+          "min": 13
         }
       ],
       "sourceId": "FireDamagePercent2",
@@ -63743,8 +63743,8 @@
       "technicalStats": [
         {
           "id": "fire_damage_+%",
-          "max": 17,
-          "min": 13
+          "max": 22,
+          "min": 18
         }
       ],
       "sourceId": "FireDamagePercent3",
@@ -63784,8 +63784,8 @@
       "technicalStats": [
         {
           "id": "fire_damage_+%",
-          "max": 22,
-          "min": 18
+          "max": 28,
+          "min": 23
         }
       ],
       "sourceId": "FireDamagePercent4",
@@ -63825,8 +63825,8 @@
       "technicalStats": [
         {
           "id": "fire_damage_+%",
-          "max": 26,
-          "min": 23
+          "max": 34,
+          "min": 29
         }
       ],
       "sourceId": "FireDamagePercent5",
@@ -63866,8 +63866,8 @@
       "technicalStats": [
         {
           "id": "fire_damage_+%",
-          "max": 30,
-          "min": 27
+          "max": 40,
+          "min": 35
         }
       ],
       "sourceId": "FireDamagePercent6",
@@ -63907,8 +63907,8 @@
       "technicalStats": [
         {
           "id": "cold_damage_+%",
-          "max": 7,
-          "min": 3
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "ColdDamagePercent1",
@@ -63948,8 +63948,8 @@
       "technicalStats": [
         {
           "id": "cold_damage_+%",
-          "max": 12,
-          "min": 8
+          "max": 17,
+          "min": 13
         }
       ],
       "sourceId": "ColdDamagePercent2",
@@ -63989,8 +63989,8 @@
       "technicalStats": [
         {
           "id": "cold_damage_+%",
-          "max": 17,
-          "min": 13
+          "max": 22,
+          "min": 18
         }
       ],
       "sourceId": "ColdDamagePercent3",
@@ -64030,8 +64030,8 @@
       "technicalStats": [
         {
           "id": "cold_damage_+%",
-          "max": 22,
-          "min": 18
+          "max": 28,
+          "min": 23
         }
       ],
       "sourceId": "ColdDamagePercent4",
@@ -64071,8 +64071,8 @@
       "technicalStats": [
         {
           "id": "cold_damage_+%",
-          "max": 26,
-          "min": 23
+          "max": 34,
+          "min": 29
         }
       ],
       "sourceId": "ColdDamagePercent5",
@@ -64112,8 +64112,8 @@
       "technicalStats": [
         {
           "id": "cold_damage_+%",
-          "max": 30,
-          "min": 27
+          "max": 40,
+          "min": 35
         }
       ],
       "sourceId": "ColdDamagePercent6",
@@ -64153,8 +64153,8 @@
       "technicalStats": [
         {
           "id": "lightning_damage_+%",
-          "max": 7,
-          "min": 3
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "LightningDamagePercent1",
@@ -64194,8 +64194,8 @@
       "technicalStats": [
         {
           "id": "lightning_damage_+%",
-          "max": 12,
-          "min": 8
+          "max": 17,
+          "min": 13
         }
       ],
       "sourceId": "LightningDamagePercent2",
@@ -64235,8 +64235,8 @@
       "technicalStats": [
         {
           "id": "lightning_damage_+%",
-          "max": 17,
-          "min": 13
+          "max": 22,
+          "min": 18
         }
       ],
       "sourceId": "LightningDamagePercent3",
@@ -64276,8 +64276,8 @@
       "technicalStats": [
         {
           "id": "lightning_damage_+%",
-          "max": 22,
-          "min": 18
+          "max": 28,
+          "min": 23
         }
       ],
       "sourceId": "LightningDamagePercent4",
@@ -64317,8 +64317,8 @@
       "technicalStats": [
         {
           "id": "lightning_damage_+%",
-          "max": 26,
-          "min": 23
+          "max": 34,
+          "min": 29
         }
       ],
       "sourceId": "LightningDamagePercent5",
@@ -64358,8 +64358,8 @@
       "technicalStats": [
         {
           "id": "lightning_damage_+%",
-          "max": 30,
-          "min": 27
+          "max": 40,
+          "min": 35
         }
       ],
       "sourceId": "LightningDamagePercent6",
@@ -64399,8 +64399,8 @@
       "technicalStats": [
         {
           "id": "chaos_damage_+%",
-          "max": 7,
-          "min": 3
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "ChaosDamagePercent1",
@@ -64440,8 +64440,8 @@
       "technicalStats": [
         {
           "id": "chaos_damage_+%",
-          "max": 12,
-          "min": 8
+          "max": 17,
+          "min": 13
         }
       ],
       "sourceId": "ChaosDamagePercent2",
@@ -64481,8 +64481,8 @@
       "technicalStats": [
         {
           "id": "chaos_damage_+%",
-          "max": 17,
-          "min": 13
+          "max": 22,
+          "min": 18
         }
       ],
       "sourceId": "ChaosDamagePercent3",
@@ -64522,8 +64522,8 @@
       "technicalStats": [
         {
           "id": "chaos_damage_+%",
-          "max": 22,
-          "min": 18
+          "max": 28,
+          "min": 23
         }
       ],
       "sourceId": "ChaosDamagePercent4",
@@ -64563,8 +64563,8 @@
       "technicalStats": [
         {
           "id": "chaos_damage_+%",
-          "max": 26,
-          "min": 23
+          "max": 34,
+          "min": 29
         }
       ],
       "sourceId": "ChaosDamagePercent5",
@@ -64604,8 +64604,8 @@
       "technicalStats": [
         {
           "id": "chaos_damage_+%",
-          "max": 30,
-          "min": 27
+          "max": 40,
+          "min": 35
         }
       ],
       "sourceId": "ChaosDamagePercent6",
@@ -66822,8 +66822,8 @@
       "technicalStats": [
         {
           "id": "physical_damage_reduction_rating_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelArmour",
@@ -66863,8 +66863,8 @@
       "technicalStats": [
         {
           "id": "armour_break_amount_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelArmourBreak",
@@ -66904,8 +66904,8 @@
       "technicalStats": [
         {
           "id": "attack_damage_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelAttackDamage",
@@ -66949,8 +66949,8 @@
       "technicalStats": [
         {
           "id": "base_chance_to_inflict_bleeding_%",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelBleedingChance",
@@ -66990,8 +66990,8 @@
       "technicalStats": [
         {
           "id": "block_chance_+%",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelBlock",
@@ -67031,8 +67031,8 @@
       "technicalStats": [
         {
           "id": "damage_+%_against_enemies_with_fully_broken_armour",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelDamagevsArmourBrokenEnemies",
@@ -67072,8 +67072,8 @@
       "technicalStats": [
         {
           "id": "elemental_damage_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelElementalDamage",
@@ -67121,8 +67121,8 @@
       "technicalStats": [
         {
           "id": "empowered_attack_damage_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelEmpoweredAttackDamage",
@@ -67162,8 +67162,8 @@
       "technicalStats": [
         {
           "id": "fire_damage_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelFireDamage",
@@ -67203,8 +67203,8 @@
       "technicalStats": [
         {
           "id": "base_reduce_enemy_fire_resistance_%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelFirePenetration",
@@ -67244,8 +67244,8 @@
       "technicalStats": [
         {
           "id": "base_ignite_effect_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelIgniteEffect",
@@ -67289,8 +67289,8 @@
       "technicalStats": [
         {
           "id": "mace_damage_+%",
-          "max": 16,
-          "min": 6
+          "max": 12,
+          "min": 9
         }
       ],
       "sourceId": "JewelMaceDamage",
@@ -67371,8 +67371,8 @@
       "technicalStats": [
         {
           "id": "melee_damage_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelMeleeDamage",
@@ -67453,8 +67453,8 @@
       "technicalStats": [
         {
           "id": "minion_maximum_life_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelMinionLife",
@@ -67494,8 +67494,8 @@
       "technicalStats": [
         {
           "id": "physical_damage_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelPhysicalDamage",
@@ -67535,8 +67535,8 @@
       "technicalStats": [
         {
           "id": "shield_armour_evasion_energy_shield_+%",
-          "max": 32,
-          "min": 18
+          "max": 30,
+          "min": 20
         }
       ],
       "sourceId": "JewelShieldDefences",
@@ -67576,8 +67576,8 @@
       "technicalStats": [
         {
           "id": "base_bleeding_effect_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelBleedingEffect",
@@ -67617,8 +67617,8 @@
       "technicalStats": [
         {
           "id": "thorns_damage_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelThorns",
@@ -67658,8 +67658,8 @@
       "technicalStats": [
         {
           "id": "totem_damage_+%",
-          "max": 18,
-          "min": 10
+          "max": 16,
+          "min": 12
         }
       ],
       "sourceId": "JewelTotemDamage",
@@ -67699,8 +67699,8 @@
       "technicalStats": [
         {
           "id": "totem_life_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelTotemLife",
@@ -67740,8 +67740,8 @@
       "technicalStats": [
         {
           "id": "warcry_damage_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelWarcryDamage",
@@ -67781,8 +67781,8 @@
       "technicalStats": [
         {
           "id": "chance_to_inflict_incision_on_attack_hit_%",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelIncisionChance",
@@ -67822,8 +67822,8 @@
       "technicalStats": [
         {
           "id": "banner_area_of_effect_+%",
-          "max": 16,
-          "min": 6
+          "max": 12,
+          "min": 9
         }
       ],
       "sourceId": "JewelBannerArea",
@@ -67863,8 +67863,8 @@
       "technicalStats": [
         {
           "id": "presence_area_+%",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelPresenceRadius",
@@ -68002,8 +68002,8 @@
       "technicalStats": [
         {
           "id": "accuracy_rating_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelAccuracy",
@@ -68043,8 +68043,8 @@
       "technicalStats": [
         {
           "id": "ailment_effect_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelAilmentEffect",
@@ -68088,8 +68088,8 @@
       "technicalStats": [
         {
           "id": "blind_effect_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelBlindEffect",
@@ -68129,8 +68129,8 @@
       "technicalStats": [
         {
           "id": "damage_+%_to_rare_and_unique_enemies",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelDamageVsRareOrUnique",
@@ -68170,8 +68170,8 @@
       "technicalStats": [
         {
           "id": "bow_accuracy_rating_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelBowAccuracyRating",
@@ -68211,8 +68211,8 @@
       "technicalStats": [
         {
           "id": "bow_damage_+%",
-          "max": 16,
-          "min": 6
+          "max": 12,
+          "min": 9
         }
       ],
       "sourceId": "JewelBowDamage",
@@ -68252,8 +68252,8 @@
       "technicalStats": [
         {
           "id": "damage_+%_while_using_charm",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelCharmDamageWhileUsing",
@@ -68293,8 +68293,8 @@
       "technicalStats": [
         {
           "id": "critical_hit_damaging_ailment_effect_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelCriticalAilmentEffect",
@@ -68338,8 +68338,8 @@
       "technicalStats": [
         {
           "id": "crossbow_damage_+%",
-          "max": 16,
-          "min": 6
+          "max": 12,
+          "min": 9
         }
       ],
       "sourceId": "JewelCrossbowDamage",
@@ -68379,8 +68379,8 @@
       "technicalStats": [
         {
           "id": "evasion_rating_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelEvasion",
@@ -68420,8 +68420,8 @@
       "technicalStats": [
         {
           "id": "damage_+%_with_herald_skills",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelHeraldDamage",
@@ -68461,8 +68461,8 @@
       "technicalStats": [
         {
           "id": "lightning_damage_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelLightningDamage",
@@ -68502,8 +68502,8 @@
       "technicalStats": [
         {
           "id": "base_reduce_enemy_lightning_resistance_%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelLightningPenetration",
@@ -68584,8 +68584,8 @@
       "technicalStats": [
         {
           "id": "base_poison_effect_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelPoisonDamage",
@@ -68625,8 +68625,8 @@
       "technicalStats": [
         {
           "id": "projectile_damage_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelProjectileDamage",
@@ -68707,8 +68707,8 @@
       "technicalStats": [
         {
           "id": "quarterstaff_damage_+%",
-          "max": 16,
-          "min": 6
+          "max": 12,
+          "min": 9
         }
       ],
       "sourceId": "JewelQuarterstaffDamage",
@@ -68834,8 +68834,8 @@
       "technicalStats": [
         {
           "id": "spear_damage_+%",
-          "max": 16,
-          "min": 6
+          "max": 12,
+          "min": 9
         }
       ],
       "sourceId": "JewelSpearDamage",
@@ -68875,8 +68875,8 @@
       "technicalStats": [
         {
           "id": "projectile_damage_+%_if_youve_dealt_melee_hit_recently",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelProjectileDamageIfMeleeHitRecently",
@@ -68916,8 +68916,8 @@
       "technicalStats": [
         {
           "id": "melee_damage_+%_if_youve_dealt_projectile_attack_hit_recently",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelMeleeDamageIfProjectileHitRecently",
@@ -68957,8 +68957,8 @@
       "technicalStats": [
         {
           "id": "parry_damage_+%",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelParryDamage",
@@ -68998,8 +68998,8 @@
       "technicalStats": [
         {
           "id": "companion_damage_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelCompanionDamage",
@@ -69039,8 +69039,8 @@
       "technicalStats": [
         {
           "id": "companion_maximum_life_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelCompanionLife",
@@ -69080,8 +69080,8 @@
       "technicalStats": [
         {
           "id": "hazard_damage_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelHazardDamage",
@@ -69121,8 +69121,8 @@
       "technicalStats": [
         {
           "id": "chaos_damage_+%",
-          "max": 13,
-          "min": 7
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelChaosDamage",
@@ -69162,8 +69162,8 @@
       "technicalStats": [
         {
           "id": "cold_damage_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelColdDamage",
@@ -69203,8 +69203,8 @@
       "technicalStats": [
         {
           "id": "base_reduce_enemy_cold_resistance_%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelColdPenetration",
@@ -69244,8 +69244,8 @@
       "technicalStats": [
         {
           "id": "damage_+%_if_you_have_consumed_a_corpse_recently",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelCorpses",
@@ -69367,8 +69367,8 @@
       "technicalStats": [
         {
           "id": "maximum_energy_shield_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelEnergyShield",
@@ -69449,8 +69449,8 @@
       "technicalStats": [
         {
           "id": "energy_shield_from_focus_+%",
-          "max": 50,
-          "min": 30
+          "max": 48,
+          "min": 32
         }
       ],
       "sourceId": "JewelFocusEnergyShield",
@@ -69490,8 +69490,8 @@
       "technicalStats": [
         {
           "id": "minion_damage_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelMinionDamage",
@@ -69531,8 +69531,8 @@
       "technicalStats": [
         {
           "id": "offering_life_+%",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelOfferingLife",
@@ -69572,8 +69572,8 @@
       "technicalStats": [
         {
           "id": "spell_damage_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelSpellDamage",
@@ -69613,8 +69613,8 @@
       "technicalStats": [
         {
           "id": "triggered_spell_spell_damage_+%",
-          "max": 18,
-          "min": 10
+          "max": 16,
+          "min": 12
         }
       ],
       "sourceId": "JewelTriggeredSpellDamage",
@@ -69654,8 +69654,8 @@
       "technicalStats": [
         {
           "id": "withered_magnitude_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelWitheredEffect",
@@ -69748,6 +69748,11 @@
           "id": "local_jewel_display_radius_change",
           "max": 2,
           "min": 2
+        },
+        {
+          "id": "local_jewel_small_passive_in_radius_effect_+%",
+          "max": -25,
+          "min": -25
         }
       ],
       "sourceId": "JewelRadiusLargeSize",
@@ -70042,7 +70047,7 @@
         {
           "id": "damage_+%_against_enemies_with_fully_broken_armour",
           "max": 4,
-          "min": 2
+          "min": 3
         }
       ],
       "sourceId": "JewelRadiusDamagevsArmourBrokenEnemies",
@@ -70254,8 +70259,8 @@
       "technicalStats": [
         {
           "id": "base_ignite_effect_+%",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelRadiusIgniteEffect",
@@ -70545,8 +70550,8 @@
       "technicalStats": [
         {
           "id": "shield_armour_evasion_energy_shield_+%",
-          "max": 15,
-          "min": 8
+          "max": 14,
+          "min": 9
         }
       ],
       "sourceId": "JewelRadiusShieldDefences",
@@ -70586,8 +70591,8 @@
       "technicalStats": [
         {
           "id": "base_bleeding_effect_+%",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelRadiusBleedingEffect",
@@ -71053,8 +71058,8 @@
       "technicalStats": [
         {
           "id": "ailment_effect_+%",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelRadiusAilmentEffect",
@@ -71221,8 +71226,8 @@
       "technicalStats": [
         {
           "id": "bow_damage_+%",
-          "max": 3,
-          "min": 2
+          "max": 2,
+          "min": 1
         }
       ],
       "sourceId": "JewelRadiusBowDamage",
@@ -71303,8 +71308,8 @@
       "technicalStats": [
         {
           "id": "critical_hit_damaging_ailment_effect_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelRadiusCriticalAilmentEffect",
@@ -71348,8 +71353,8 @@
       "technicalStats": [
         {
           "id": "crossbow_damage_+%",
-          "max": 3,
-          "min": 2
+          "max": 2,
+          "min": 1
         }
       ],
       "sourceId": "JewelRadiusCrossbowDamage",
@@ -71594,8 +71599,8 @@
       "technicalStats": [
         {
           "id": "base_poison_effect_+%",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelRadiusPoisonDamage",
@@ -72296,7 +72301,7 @@
         {
           "id": "curse_area_of_effect_+%",
           "max": 6,
-          "min": 3
+          "min": 4
         }
       ],
       "sourceId": "JewelRadiusCurseArea",
@@ -72459,8 +72464,8 @@
       "technicalStats": [
         {
           "id": "energy_shield_from_focus_+%",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelRadiusFocusEnergyShield",
@@ -72705,8 +72710,8 @@
       "technicalStats": [
         {
           "id": "armour_break_and_sundered_armour_duration_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelArmourBreakDuration",
@@ -72746,8 +72751,8 @@
       "technicalStats": [
         {
           "id": "base_bleed_duration_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelBleedingDuration",
@@ -72787,8 +72792,8 @@
       "technicalStats": [
         {
           "id": "ignite_chance_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelIgniteChance",
@@ -72832,8 +72837,8 @@
       "technicalStats": [
         {
           "id": "skill_effect_duration_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelIncreasedDuration",
@@ -72877,8 +72882,8 @@
       "technicalStats": [
         {
           "id": "knockback_distance_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelKnockback",
@@ -72959,8 +72964,8 @@
       "technicalStats": [
         {
           "id": "base_life_leech_amount_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelLifeLeech",
@@ -73000,8 +73005,8 @@
       "technicalStats": [
         {
           "id": "life_regeneration_rate_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelLifeRegeneration",
@@ -73041,8 +73046,8 @@
       "technicalStats": [
         {
           "id": "mace_hit_damage_stun_multiplier_+%",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelMaceStun",
@@ -73123,8 +73128,8 @@
       "technicalStats": [
         {
           "id": "minion_additional_physical_damage_reduction_%",
-          "max": 16,
-          "min": 6
+          "max": 12,
+          "min": 9
         }
       ],
       "sourceId": "JewelMinionPhysicalDamageReduction",
@@ -73246,8 +73251,8 @@
       "technicalStats": [
         {
           "id": "hit_damage_stun_multiplier_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelStunBuildup",
@@ -73287,8 +73292,8 @@
       "technicalStats": [
         {
           "id": "stun_threshold_+%",
-          "max": 16,
-          "min": 6
+          "max": 12,
+          "min": 9
         }
       ],
       "sourceId": "JewelStunThreshold",
@@ -73328,8 +73333,8 @@
       "technicalStats": [
         {
           "id": "summon_totem_cast_speed_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelTotemPlacementSpeed",
@@ -73369,8 +73374,8 @@
       "technicalStats": [
         {
           "id": "warcry_cooldown_speed_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelWarcryCooldown",
@@ -73410,8 +73415,8 @@
       "technicalStats": [
         {
           "id": "warcry_speed_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelWarcrySpeed",
@@ -73451,8 +73456,8 @@
       "technicalStats": [
         {
           "id": "glory_generation_+%_for_banners",
-          "max": 20,
-          "min": 15
+          "max": 21,
+          "min": 14
         }
       ],
       "sourceId": "JewelBannerValourGained",
@@ -73492,8 +73497,8 @@
       "technicalStats": [
         {
           "id": "banner_duration_+%",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelBannerDuration",
@@ -73578,8 +73583,8 @@
       "technicalStats": [
         {
           "id": "ailment_chance_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelAilmentChance",
@@ -73623,8 +73628,8 @@
       "technicalStats": [
         {
           "id": "ailment_threshold_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelAilmentThreshold",
@@ -73664,8 +73669,8 @@
       "technicalStats": [
         {
           "id": "attack_critical_strike_chance_+%",
-          "max": 16,
-          "min": 6
+          "max": 12,
+          "min": 9
         }
       ],
       "sourceId": "JewelAttackCriticalChance",
@@ -73705,8 +73710,8 @@
       "technicalStats": [
         {
           "id": "attack_critical_strike_multiplier_+",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelAttackCriticalDamage",
@@ -73787,8 +73792,8 @@
       "technicalStats": [
         {
           "id": "attacks_chance_to_blind_on_hit_%",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelBlindonHit",
@@ -73910,8 +73915,8 @@
       "technicalStats": [
         {
           "id": "charm_duration_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelCharmDuration",
@@ -73951,8 +73956,8 @@
       "technicalStats": [
         {
           "id": "charm_charges_gained_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelCharmChargesGained",
@@ -74115,8 +74120,8 @@
       "technicalStats": [
         {
           "id": "damaging_ailment_duration_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelDamagingAilmentDuration",
@@ -74160,8 +74165,8 @@
       "technicalStats": [
         {
           "id": "base_chance_to_daze_%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelDazeBuildup",
@@ -74201,8 +74206,8 @@
       "technicalStats": [
         {
           "id": "debuff_time_passed_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelDebuffExpiry",
@@ -74246,8 +74251,8 @@
       "technicalStats": [
         {
           "id": "ignite_shock_chill_duration_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelElementalAilmentDuration",
@@ -74287,8 +74292,8 @@
       "technicalStats": [
         {
           "id": "damaging_ailments_deal_damage_+%_faster",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelFasterAilments",
@@ -74332,8 +74337,8 @@
       "technicalStats": [
         {
           "id": "flask_charges_gained_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelFlaskChargesGained",
@@ -74373,8 +74378,8 @@
       "technicalStats": [
         {
           "id": "flask_duration_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelFlaskDuration",
@@ -74455,8 +74460,8 @@
       "technicalStats": [
         {
           "id": "flask_life_to_recover_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelLifeFlaskRecovery",
@@ -74496,8 +74501,8 @@
       "technicalStats": [
         {
           "id": "life_flask_charges_gained_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelLifeFlaskChargeGen",
@@ -74537,8 +74542,8 @@
       "technicalStats": [
         {
           "id": "mana_flask_charges_gained_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelManaFlaskChargeGen",
@@ -74578,8 +74583,8 @@
       "technicalStats": [
         {
           "id": "flask_mana_to_recover_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelManaFlaskRecovery",
@@ -74619,8 +74624,8 @@
       "technicalStats": [
         {
           "id": "base_mana_leech_amount_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelManaLeech",
@@ -74660,8 +74665,8 @@
       "technicalStats": [
         {
           "id": "mark_use_speed_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelMarkCastSpeed",
@@ -74701,8 +74706,8 @@
       "technicalStats": [
         {
           "id": "mark_skill_duration_+%",
-          "max": 32,
-          "min": 18
+          "max": 30,
+          "min": 20
         }
       ],
       "sourceId": "JewelMarkDuration",
@@ -74824,8 +74829,8 @@
       "technicalStats": [
         {
           "id": "base_chance_to_pierce_%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelPiercingProjectiles",
@@ -74865,8 +74870,8 @@
       "technicalStats": [
         {
           "id": "hit_damage_pin_multiplier_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelPinBuildup",
@@ -74906,8 +74911,8 @@
       "technicalStats": [
         {
           "id": "base_chance_to_poison_on_hit_%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelPoisonChance",
@@ -74947,8 +74952,8 @@
       "technicalStats": [
         {
           "id": "base_poison_duration_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelPoisonDuration",
@@ -74988,8 +74993,8 @@
       "technicalStats": [
         {
           "id": "quarterstaff_hit_damage_freeze_multiplier_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelQuarterstaffFreezeBuildup",
@@ -75074,8 +75079,8 @@
       "technicalStats": [
         {
           "id": "shock_chance_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelShockChance",
@@ -75119,8 +75124,8 @@
       "technicalStats": [
         {
           "id": "shock_duration_+%",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelShockDuration",
@@ -75164,8 +75169,8 @@
       "technicalStats": [
         {
           "id": "base_slow_potency_+%",
-          "max": -5,
-          "min": -10
+          "max": -6,
+          "min": -6
         }
       ],
       "sourceId": "JewelSlowEffectOnSelf",
@@ -75246,8 +75251,8 @@
       "technicalStats": [
         {
           "id": "spear_critical_strike_multiplier_+",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelSpearCriticalDamage",
@@ -75287,8 +75292,8 @@
       "technicalStats": [
         {
           "id": "stun_threshold_+%_when_not_stunned_recently",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelStunThresholdIfNotStunnedRecently",
@@ -75369,8 +75374,8 @@
       "technicalStats": [
         {
           "id": "parry_stun_threshold_+%_during_parry",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelStunThresholdDuringParry",
@@ -75451,8 +75456,8 @@
       "technicalStats": [
         {
           "id": "chill_duration_+%",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelChillDuration",
@@ -75492,8 +75497,8 @@
       "technicalStats": [
         {
           "id": "critical_strike_chance_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelCriticalChance",
@@ -75533,8 +75538,8 @@
       "technicalStats": [
         {
           "id": "base_critical_strike_multiplier_+",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelCriticalDamage",
@@ -75574,8 +75579,8 @@
       "technicalStats": [
         {
           "id": "base_spell_critical_strike_multiplier_+",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelSpellCriticalDamage",
@@ -75615,8 +75620,8 @@
       "technicalStats": [
         {
           "id": "curse_delay_+%",
-          "max": -5,
-          "min": -15
+          "max": -8,
+          "min": -8
         }
       ],
       "sourceId": "JewelCurseDelay",
@@ -75656,8 +75661,8 @@
       "technicalStats": [
         {
           "id": "base_curse_duration_+%",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelCurseDuration",
@@ -75697,8 +75702,8 @@
       "technicalStats": [
         {
           "id": "base_damage_removed_from_mana_before_life_%",
-          "max": 4,
-          "min": 2
+          "max": 6,
+          "min": 6
         }
       ],
       "sourceId": "JewelDamagefromMana",
@@ -75779,8 +75784,8 @@
       "technicalStats": [
         {
           "id": "hit_damage_freeze_multiplier_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelFreezeAmount",
@@ -75820,8 +75825,8 @@
       "technicalStats": [
         {
           "id": "freeze_threshold_+%",
-          "max": 32,
-          "min": 18
+          "max": 30,
+          "min": 20
         }
       ],
       "sourceId": "JewelFreezeThreshold",
@@ -75984,8 +75989,8 @@
       "technicalStats": [
         {
           "id": "mana_regeneration_rate_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelManaRegeneration",
@@ -76107,8 +76112,8 @@
       "technicalStats": [
         {
           "id": "minion_chaos_resistance_%",
-          "max": 13,
-          "min": 7
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelMinionChaosResistance",
@@ -76148,8 +76153,8 @@
       "technicalStats": [
         {
           "id": "minion_critical_strike_chance_+%",
-          "max": 20,
-          "min": 10
+          "max": 18,
+          "min": 12
         }
       ],
       "sourceId": "JewelMinionCriticalChance",
@@ -76189,8 +76194,8 @@
       "technicalStats": [
         {
           "id": "minion_critical_strike_multiplier_+",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelMinionCriticalMultiplier",
@@ -76230,8 +76235,8 @@
       "technicalStats": [
         {
           "id": "minion_elemental_resistance_%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelMinionResistances",
@@ -76271,8 +76276,8 @@
       "technicalStats": [
         {
           "id": "offering_duration_+%",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelOfferingDuration",
@@ -76312,8 +76317,8 @@
       "technicalStats": [
         {
           "id": "spell_critical_strike_chance_+%",
-          "max": 15,
-          "min": 5
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelSpellCriticalChance",
@@ -76352,9 +76357,9 @@
       "displayText": "Erhaltet zusätzliche Betäubungsschwelle in Höhe von (5—15)% des maximalen Energieschilds",
       "technicalStats": [
         {
-          "id": "stun_threshold_+_from_%_maximum_energy_shield",
-          "max": 15,
-          "min": 5
+          "id": "add_%_maximum_energy_shield_to_stun_threshold",
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelStunThresholdfromEnergyShield",
@@ -76393,9 +76398,9 @@
       "displayText": "Erhaltet zusätzliche Schwelle für Beeinträchtigungen in Höhe von (5—15)% des maximalen Energieschilds",
       "technicalStats": [
         {
-          "id": "ailment_threshold_+_from_%_maximum_energy_shield",
-          "max": 15,
-          "min": 5
+          "id": "add_%_maximum_energy_shield_to_ailment_threshold",
+          "max": 12,
+          "min": 8
         }
       ],
       "sourceId": "JewelAilmentThresholdfromEnergyShield",
@@ -76435,8 +76440,8 @@
       "technicalStats": [
         {
           "id": "local_jewel_small_passive_in_radius_effect_+%",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelRadiusSmallNodeEffect",
@@ -76476,8 +76481,8 @@
       "technicalStats": [
         {
           "id": "local_jewel_notable_passive_in_radius_effect_+%",
-          "max": 25,
-          "min": 15
+          "max": 24,
+          "min": 16
         }
       ],
       "sourceId": "JewelRadiusNotableEffectNew",
@@ -76517,8 +76522,8 @@
       "technicalStats": [
         {
           "id": "armour_break_and_sundered_armour_duration_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelRadiusArmourBreakDuration",
@@ -76558,8 +76563,8 @@
       "technicalStats": [
         {
           "id": "base_bleed_duration_+%",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelRadiusBleedingDuration",
@@ -76689,8 +76694,8 @@
       "technicalStats": [
         {
           "id": "knockback_distance_+%",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelRadiusKnockback",
@@ -76854,7 +76859,7 @@
         {
           "id": "mace_hit_damage_stun_multiplier_+%",
           "max": 12,
-          "min": 6
+          "min": 8
         }
       ],
       "sourceId": "JewelRadiusMaceStun",
@@ -77017,8 +77022,8 @@
       "technicalStats": [
         {
           "id": "hit_damage_stun_multiplier_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelRadiusStunBuildup",
@@ -77140,8 +77145,8 @@
       "technicalStats": [
         {
           "id": "warcry_cooldown_speed_+%",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelRadiusWarcryCooldown",
@@ -77349,8 +77354,8 @@
       "technicalStats": [
         {
           "id": "ailment_chance_+%",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelRadiusAilmentChance",
@@ -77435,8 +77440,8 @@
       "technicalStats": [
         {
           "id": "attack_critical_strike_chance_+%",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelRadiusAttackCriticalChance",
@@ -77476,8 +77481,8 @@
       "technicalStats": [
         {
           "id": "attack_critical_strike_multiplier_+",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelRadiusAttackCriticalDamage",
@@ -77722,8 +77727,8 @@
       "technicalStats": [
         {
           "id": "charm_charges_gained_+%",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelRadiusCharmChargesGained",
@@ -77887,7 +77892,7 @@
         {
           "id": "damaging_ailment_duration_+%",
           "max": 5,
-          "min": 3
+          "min": 4
         }
       ],
       "sourceId": "JewelRadiusDamagingAilmentDuration",
@@ -78267,8 +78272,8 @@
       "technicalStats": [
         {
           "id": "life_flask_charges_gained_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelRadiusLifeFlaskChargeGen",
@@ -78308,8 +78313,8 @@
       "technicalStats": [
         {
           "id": "mana_flask_charges_gained_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelRadiusManaFlaskChargeGen",
@@ -78554,8 +78559,8 @@
       "technicalStats": [
         {
           "id": "base_chance_to_pierce_%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelRadiusPiercingProjectiles",
@@ -78595,8 +78600,8 @@
       "technicalStats": [
         {
           "id": "hit_damage_pin_multiplier_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelRadiusPinBuildup",
@@ -78677,8 +78682,8 @@
       "technicalStats": [
         {
           "id": "base_poison_duration_+%",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelRadiusPoisonDuration",
@@ -78718,8 +78723,8 @@
       "technicalStats": [
         {
           "id": "quarterstaff_hit_damage_freeze_multiplier_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelRadiusQuarterstaffFreezeBuildup",
@@ -78976,8 +78981,8 @@
       "technicalStats": [
         {
           "id": "spear_critical_strike_multiplier_+",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelRadiusSpearCriticalDamage",
@@ -79058,8 +79063,8 @@
       "technicalStats": [
         {
           "id": "parry_skill_effect_duration_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelRadiusParriedDebuffDuration",
@@ -79182,7 +79187,7 @@
         {
           "id": "chill_duration_+%",
           "max": 12,
-          "min": 6
+          "min": 8
         }
       ],
       "sourceId": "JewelRadiusChillDuration",
@@ -79222,8 +79227,8 @@
       "technicalStats": [
         {
           "id": "critical_strike_chance_+%",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelRadiusCriticalChance",
@@ -79263,8 +79268,8 @@
       "technicalStats": [
         {
           "id": "base_critical_strike_multiplier_+",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelRadiusCriticalDamage",
@@ -79304,8 +79309,8 @@
       "technicalStats": [
         {
           "id": "base_spell_critical_strike_multiplier_+",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelRadiusSpellCriticalDamage",
@@ -79468,8 +79473,8 @@
       "technicalStats": [
         {
           "id": "hit_damage_freeze_multiplier_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelRadiusFreezeAmount",
@@ -79796,8 +79801,8 @@
       "technicalStats": [
         {
           "id": "minion_critical_strike_chance_+%",
-          "max": 10,
-          "min": 5
+          "max": 9,
+          "min": 6
         }
       ],
       "sourceId": "JewelRadiusMinionCriticalChance",
@@ -79838,7 +79843,7 @@
         {
           "id": "minion_critical_strike_multiplier_+",
           "max": 12,
-          "min": 6
+          "min": 8
         }
       ],
       "sourceId": "JewelRadiusMinionCriticalMultiplier",
@@ -79920,7 +79925,7 @@
         {
           "id": "offering_duration_+%",
           "max": 12,
-          "min": 6
+          "min": 8
         }
       ],
       "sourceId": "JewelRadiusOfferingDuration",
@@ -79960,8 +79965,8 @@
       "technicalStats": [
         {
           "id": "spell_critical_strike_chance_+%",
-          "max": 7,
-          "min": 3
+          "max": 6,
+          "min": 4
         }
       ],
       "sourceId": "JewelRadiusSpellCriticalChance",
@@ -80000,7 +80005,7 @@
       "displayText": "Kleine Passive Fertigkeiten im Radius gewähren auch Erhaltet zusätzliche Betäubungsschwelle in Höhe von (1—2)% des maximalen Energieschilds",
       "technicalStats": [
         {
-          "id": "stun_threshold_+_from_%_maximum_energy_shield",
+          "id": "add_%_maximum_energy_shield_to_stun_threshold",
           "max": 2,
           "min": 1
         }
@@ -80041,7 +80046,7 @@
       "displayText": "Kleine Passive Fertigkeiten im Radius gewähren auch Erhaltet zusätzliche Schwelle für Beeinträchtigungen in Höhe von (1—2)% des maximalen Energieschilds",
       "technicalStats": [
         {
-          "id": "ailment_threshold_+_from_%_maximum_energy_shield",
+          "id": "add_%_maximum_energy_shield_to_ailment_threshold",
           "max": 2,
           "min": 1
         }

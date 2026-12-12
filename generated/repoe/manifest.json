@@ -1,40 +1,40 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T20:57:03.386Z",
+  "generatedAt": "2026-12-12T19:42:08.035Z",
   "source": {
     "root": "https://repoe-fork.github.io/poe2",
     "files": {
       "baseItems": {
         "url": "https://repoe-fork.github.io/poe2/base_items.min.json",
-        "bytes": 3116877,
-        "sha256": "e86a1919950682e4041cb96e599b7f217cc0ea584cd9a817acc9825d0789eed6"
+        "bytes": 3339216,
+        "sha256": "cf6aed517c5380a1db83e53ca60b4f90dccfcfbffa70f2017b65788e7ce6617c"
       },
       "mods": {
         "url": "https://repoe-fork.github.io/poe2/mods.min.json",
-        "bytes": 9168111,
-        "sha256": "a8c1b9049bad2f9d67b467d5379505e297214fd49623200b230392550a23ecf2"
+        "bytes": 9624223,
+        "sha256": "d24f35a83cf0fdfddec2defc4155e8a51e3696acac8c4752b9e237ceb5e3338f"
       },
       "modsByBase": {
         "url": "https://repoe-fork.github.io/poe2/mods_by_base.min.json",
-        "bytes": 3652143,
-        "sha256": "f7b36482847fad7ab3c518b5e641b64422716968aa737ced9c61e0fafe0f374c"
+        "bytes": 4293176,
+        "sha256": "3e3e29e393d6fee3a839350f1b933095abf188e80d6f0fe0bc4745e83964a2f1"
       },
       "itemClasses": {
         "url": "https://repoe-fork.github.io/poe2/item_classes.min.json",
-        "bytes": 8763,
-        "sha256": "34971a7a2453d2ebcd77f4fd3a7b9251cab17534d8c215742101cb2437fbd380"
+        "bytes": 9150,
+        "sha256": "3489e833f46601879ba22d51526e878ce26d1d11d414a9687456fe38dab2fdfb"
       },
       "tags": {
         "url": "https://repoe-fork.github.io/poe2/tags.min.json",
-        "bytes": 25084,
-        "sha256": "9240cf83b237ca1b80e41940477d91128ffd64a89ec27f23de33762de714ef30"
+        "bytes": 25597,
+        "sha256": "de7e57e0105ef4a21f45ca9cd05acfd915b767de8b034a75353b2be0536565e6"
       }
     }
   },
   "counts": {
-    "bases": 5496,
-    "mods": 16911,
-    "modPools": 82,
+    "bases": 5921,
+    "mods": 18697,
+    "modPools": 85,
     "poolBaseMatches": 0,
     "poolModReferences": 0,
     "missingPoolModReferences": 0
@@ -63,7 +63,6 @@
       "grants_skill_gems",
       "groups",
       "implicit_tags",
-      "is_essence_only",
       "name",
       "required_level",
       "spawn_weights",
