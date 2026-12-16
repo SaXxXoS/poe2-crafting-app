@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://repoe-fork.github.io/poe2",
-  "generatedAt": "2026-12-14T20:56:52.632Z",
+  "generatedAt": "2026-12-16T00:25:02.563Z",
   "count": 18697,
   "mods": [
     {
@@ -1034108,6 +1034108,14 @@
       ],
       "spawnWeights": [
         {
+          "tag": "shield",
+          "weight": 0
+        },
+        {
+          "tag": "focus",
+          "weight": 0
+        },
+        {
           "tag": "helmet",
           "weight": 0
         },
@@ -1034157,6 +1034165,14 @@
         "name": "of Blood",
         "required_level": 65,
         "spawn_weights": [
+          {
+            "tag": "shield",
+            "weight": 0
+          },
+          {
+            "tag": "focus",
+            "weight": 0
+          },
           {
             "tag": "helmet",
             "weight": 0
@@ -1034217,6 +1034233,14 @@
       ],
       "spawnWeights": [
         {
+          "tag": "shield",
+          "weight": 0
+        },
+        {
+          "tag": "focus",
+          "weight": 0
+        },
+        {
           "tag": "helmet",
           "weight": 0
         },
@@ -1034264,6 +1034288,14 @@
         "name": "of Blood",
         "required_level": 65,
         "spawn_weights": [
+          {
+            "tag": "shield",
+            "weight": 0
+          },
+          {
+            "tag": "focus",
+            "weight": 0
+          },
           {
             "tag": "helmet",
             "weight": 0
@@ -1034324,6 +1034356,14 @@
       ],
       "spawnWeights": [
         {
+          "tag": "shield",
+          "weight": 0
+        },
+        {
+          "tag": "focus",
+          "weight": 0
+        },
+        {
           "tag": "helmet",
           "weight": 0
         },
@@ -1034371,6 +1034411,14 @@
         "name": "of Blood",
         "required_level": 65,
         "spawn_weights": [
+          {
+            "tag": "shield",
+            "weight": 0
+          },
+          {
+            "tag": "focus",
+            "weight": 0
+          },
           {
             "tag": "helmet",
             "weight": 0
@@ -1044080,9 +1044128,7 @@
           }
         ],
         "type": "DummyStatDisplayNothing",
-        "grants_skill_gems": [
-          "Metadata/Items/Gems/SkillGemPoisonCoating"
-        ]
+        "grants_skill_gems": []
       }
     },
     {
@@ -1045388,7 +1045434,7 @@
     {
       "id": "AssassinCoinPrefixAllDefences1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1045419,7 +1045465,7 @@
           "defences"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1045441,7 +1045487,7 @@
     {
       "id": "AssassinCoinPrefixAllDefences2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1045472,7 +1045518,7 @@
           "defences"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1045494,7 +1045540,7 @@
     {
       "id": "AssassinCoinPrefixGlobalEvasionRatingPercent1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1045526,7 +1045572,7 @@
           "evasion"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1045548,7 +1045594,7 @@
     {
       "id": "AssassinCoinPrefixGlobalEvasionRatingPercent2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1045580,7 +1045626,7 @@
           "evasion"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1045602,7 +1045648,7 @@
     {
       "id": "AssassinCoinPrefixGlobalEnergyShieldPercent1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1045634,7 +1045680,7 @@
           "energy_shield"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1045656,7 +1045702,7 @@
     {
       "id": "AssassinCoinPrefixGlobalEnergyShieldPercent2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1045688,7 +1045734,7 @@
           "energy_shield"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1045710,7 +1045756,7 @@
     {
       "id": "AssassinCoinPrefixBlindEffect1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1045739,7 +1045785,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1045761,7 +1045807,7 @@
     {
       "id": "AssassinCoinPrefixBlindEffect2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1045790,7 +1045836,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1045812,7 +1045858,7 @@
     {
       "id": "AssassinCoinPrefixMaximumLifeIncreasePercent1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1045844,7 +1045890,7 @@
           "life"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1045866,7 +1045912,7 @@
     {
       "id": "AssassinCoinPrefixMaximumLifeIncreasePercent2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1045898,7 +1045944,7 @@
           "life"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1045920,7 +1045966,7 @@
     {
       "id": "AssassinCoinPrefixMaximumManaIncreasePercent1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1045952,7 +1045998,7 @@
           "mana"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1045974,7 +1046020,7 @@
     {
       "id": "AssassinCoinPrefixMaximumManaIncreasePercent2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046006,7 +1046052,7 @@
           "mana"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046028,7 +1046074,7 @@
     {
       "id": "AssassinCoinPrefixAttackDamage1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046060,7 +1046106,7 @@
           "attack"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046082,7 +1046128,7 @@
     {
       "id": "AssassinCoinPrefixAttackDamage2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046114,7 +1046160,7 @@
           "attack"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046136,7 +1046182,7 @@
     {
       "id": "AssassinCoinPrefixElementalDamagePercent1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046172,7 +1046218,7 @@
           "lightning"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046194,7 +1046240,7 @@
     {
       "id": "AssassinCoinPrefixElementalDamagePercent2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046230,7 +1046276,7 @@
           "lightning"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046252,7 +1046298,7 @@
     {
       "id": "AssassinCoinPrefixPhysicalDamagePercent1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046285,7 +1046331,7 @@
           "physical"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046307,7 +1046353,7 @@
     {
       "id": "AssassinCoinPrefixPhysicalDamagePercent2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046340,7 +1046386,7 @@
           "physical"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046362,7 +1046408,7 @@
     {
       "id": "AssassinCoinPrefixChaosDamage1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046395,7 +1046441,7 @@
           "chaos"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046417,7 +1046463,7 @@
     {
       "id": "AssassinCoinPrefixChaosDamage2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046450,7 +1046496,7 @@
           "chaos"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046472,7 +1046518,7 @@
     {
       "id": "AssassinCoinPrefixAmbushDamage1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046503,7 +1046549,7 @@
           "damage"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046525,7 +1046571,7 @@
     {
       "id": "AssassinCoinPrefixAmbushDamage2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046556,7 +1046602,7 @@
           "damage"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046578,7 +1046624,7 @@
     {
       "id": "AssassinCoinPrefixImpaleEffect1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046609,7 +1046655,7 @@
           "physical"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046631,7 +1046677,7 @@
     {
       "id": "AssassinCoinPrefixImpaleEffect2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046662,7 +1046708,7 @@
           "physical"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046684,7 +1046730,7 @@
     {
       "id": "AssassinCoinPrefixGlobalCooldownRecovery1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046713,7 +1046759,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046735,7 +1046781,7 @@
     {
       "id": "AssassinCoinPrefixGlobalCooldownRecovery2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046764,7 +1046810,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046786,7 +1046832,7 @@
     {
       "id": "AssassinCoinPrefixAdditionalMaximumImpale1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046819,7 +1046865,7 @@
           "physical"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046841,7 +1046887,7 @@
     {
       "id": "AssassinCoinPrefixAdditionalMaximumImpale2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046874,7 +1046920,7 @@
           "physical"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046896,7 +1046942,7 @@
     {
       "id": "AssassinCoinPrefixImpaleSurpassingChanceExtraction1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046929,7 +1046975,7 @@
           "physical"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1046951,7 +1046997,7 @@
     {
       "id": "AssassinCoinPrefixImpaleSurpassingChanceExtraction2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1046984,7 +1047030,7 @@
           "physical"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047006,7 +1047052,7 @@
     {
       "id": "AssassinCoinPrefixIncreasedAccuracyPercent1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047037,7 +1047083,7 @@
           "attack"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047059,7 +1047105,7 @@
     {
       "id": "AssassinCoinPrefixIncreasedAccuracyPercent2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047090,7 +1047136,7 @@
           "attack"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047112,7 +1047158,7 @@
     {
       "id": "AssassinCoinPrefixElementalPenetration1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047145,7 +1047191,7 @@
           "elemental"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047167,7 +1047213,7 @@
     {
       "id": "AssassinCoinPrefixElementalPenetration2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047200,7 +1047246,7 @@
           "elemental"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047222,7 +1047268,7 @@
     {
       "id": "AssassinCoinPrefixCriticalStrikeChance1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047253,7 +1047299,7 @@
           "critical"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047275,7 +1047321,7 @@
     {
       "id": "AssassinCoinPrefixCriticalStrikeChance2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047306,7 +1047352,7 @@
           "critical"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047328,7 +1047374,7 @@
     {
       "id": "AssassinCoinPrefixCriticalStrikeMultiplier1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047360,7 +1047406,7 @@
           "critical"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047382,7 +1047428,7 @@
     {
       "id": "AssassinCoinPrefixCriticalStrikeMultiplier2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047414,7 +1047460,7 @@
           "critical"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047436,7 +1047482,7 @@
     {
       "id": "AssassinCoinPrefixManaCostEfficiency1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047468,7 +1047514,7 @@
           "mana"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047490,7 +1047536,7 @@
     {
       "id": "AssassinCoinPrefixManaCostEfficiency2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047522,7 +1047568,7 @@
           "mana"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047544,7 +1047590,7 @@
     {
       "id": "AssassinCoinPrefixCurseEffect1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047576,7 +1047622,7 @@
           "curse"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047598,7 +1047644,7 @@
     {
       "id": "AssassinCoinPrefixCurseEffect2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047630,7 +1047676,7 @@
           "curse"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047652,7 +1047698,7 @@
     {
       "id": "AssassinCoinPrefixLifeLeechAmount1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047684,7 +1047730,7 @@
           "life"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047706,7 +1047752,7 @@
     {
       "id": "AssassinCoinPrefixLifeLeechAmount2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047738,7 +1047784,7 @@
           "life"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047760,7 +1047806,7 @@
     {
       "id": "AssassinCoinPrefixBeltFlaskRecovery1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047794,7 +1047840,7 @@
           "mana"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047816,7 +1047862,7 @@
     {
       "id": "AssassinCoinPrefixBeltFlaskRecovery2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047850,7 +1047896,7 @@
           "mana"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047872,7 +1047918,7 @@
     {
       "id": "AssassinCoinPrefixAilmentEffect1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047904,7 +1047950,7 @@
           "ailment"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047926,7 +1047972,7 @@
     {
       "id": "AssassinCoinPrefixAilmentEffect2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1047958,7 +1048004,7 @@
           "ailment"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1047980,7 +1048026,7 @@
     {
       "id": "AssassinCoinPrefixDamagingAilmentDuration1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048011,7 +1048057,7 @@
           "ailment"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048033,7 +1048079,7 @@
     {
       "id": "AssassinCoinPrefixDamagingAilmentDuration2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048064,7 +1048110,7 @@
           "ailment"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048086,7 +1048132,7 @@
     {
       "id": "AssassinCoinPrefixFasterAilmentDamageForJewel1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048118,7 +1048164,7 @@
           "ailment"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048140,7 +1048186,7 @@
     {
       "id": "AssassinCoinPrefixFasterAilmentDamageForJewel2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048172,7 +1048218,7 @@
           "ailment"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048194,7 +1048240,7 @@
     {
       "id": "AssassinCoinPrefixMarkEffect1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048223,7 +1048269,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048245,7 +1048291,7 @@
     {
       "id": "AssassinCoinPrefixMarkEffect2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048274,7 +1048320,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048296,7 +1048342,7 @@
     {
       "id": "AssassinCoinPrefixProjectileSpeed1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048327,7 +1048373,7 @@
           "speed"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048349,7 +1048395,7 @@
     {
       "id": "AssassinCoinPrefixProjectileSpeed2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048380,7 +1048426,7 @@
           "speed"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048402,7 +1048448,7 @@
     {
       "id": "AssassinCoinPrefixRemnantEffect1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048431,7 +1048477,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048453,7 +1048499,7 @@
     {
       "id": "AssassinCoinPrefixRemnantEffect2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048482,7 +1048528,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048504,7 +1048550,7 @@
     {
       "id": "AssassinCoinPrefixRemnantPickupRadiusIncrease1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048533,7 +1048579,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048555,7 +1048601,7 @@
     {
       "id": "AssassinCoinPrefixRemnantPickupRadiusIncrease2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048584,7 +1048630,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048606,7 +1048652,7 @@
     {
       "id": "AssassinCoinPrefixAreaOfEffect1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048635,7 +1048681,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048657,7 +1048703,7 @@
     {
       "id": "AssassinCoinPrefixAreaOfEffect2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048686,7 +1048732,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048708,7 +1048754,7 @@
     {
       "id": "AssassinCoinPrefixDamageVsRareOrUnique1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048739,7 +1048785,7 @@
           "damage"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048761,7 +1048807,7 @@
     {
       "id": "AssassinCoinPrefixDamageVsRareOrUnique2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048792,7 +1048838,7 @@
           "damage"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048814,7 +1048860,7 @@
     {
       "id": "AssassinCoinPrefixIncreasedBlockChance1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048845,7 +1048891,7 @@
           "block"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048867,7 +1048913,7 @@
     {
       "id": "AssassinCoinPrefixIncreasedBlockChance2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048898,7 +1048944,7 @@
           "block"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048920,7 +1048966,7 @@
     {
       "id": "AssassinCoinPrefixExertedAttackDamage1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1048952,7 +1048998,7 @@
           "attack"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1048974,7 +1049020,7 @@
     {
       "id": "AssassinCoinPrefixExertedAttackDamage2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049006,7 +1049052,7 @@
           "attack"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049028,7 +1049074,7 @@
     {
       "id": "AssassinCoinPrefixEnergyGeneration1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049057,7 +1049103,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049079,7 +1049125,7 @@
     {
       "id": "AssassinCoinPrefixEnergyGeneration2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049108,7 +1049154,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049130,7 +1049176,7 @@
     {
       "id": "AssassinCoinPrefixEnergyShieldDelay1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049162,7 +1049208,7 @@
           "energy_shield"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049184,7 +1049230,7 @@
     {
       "id": "AssassinCoinPrefixEnergyShieldDelay2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049216,7 +1049262,7 @@
           "energy_shield"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049238,7 +1049284,7 @@
     {
       "id": "AssassinCoinPrefixElectrocuteDamageIncrease1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049267,7 +1049313,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049289,7 +1049335,7 @@
     {
       "id": "AssassinCoinPrefixElectrocuteDamageIncrease2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049318,7 +1049364,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049340,7 +1049386,7 @@
     {
       "id": "AssassinCoinPrefixFreezeDamageIncrease1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049377,7 +1049423,7 @@
           "ailment"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049399,7 +1049445,7 @@
     {
       "id": "AssassinCoinPrefixFreezeDamageIncrease2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049436,7 +1049482,7 @@
           "ailment"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049458,7 +1049504,7 @@
     {
       "id": "AssassinCoinPrefixStunDamageIncrease1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049487,7 +1049533,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049509,7 +1049555,7 @@
     {
       "id": "AssassinCoinPrefixStunDamageIncrease2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049538,7 +1049584,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049560,7 +1049606,7 @@
     {
       "id": "AssassinCoinPrefixPinBuildup1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049589,7 +1049635,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049611,7 +1049657,7 @@
     {
       "id": "AssassinCoinPrefixPinBuildup2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049640,7 +1049686,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049662,7 +1049708,7 @@
     {
       "id": "AssassinCoinPrefixIncreasedAilmentThreshold1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049693,7 +1049739,7 @@
           "ailment"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049715,7 +1049761,7 @@
     {
       "id": "AssassinCoinPrefixIncreasedAilmentThreshold2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049746,7 +1049792,7 @@
           "ailment"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049768,7 +1049814,7 @@
     {
       "id": "AssassinCoinPrefixIncreasedStunThreshold1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049797,7 +1049843,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049819,7 +1049865,7 @@
     {
       "id": "AssassinCoinPrefixIncreasedStunThreshold2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049848,7 +1049894,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049870,7 +1049916,7 @@
     {
       "id": "AssassinCoinPrefixWarcrySpeed1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049901,7 +1049947,7 @@
           "speed"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049923,7 +1049969,7 @@
     {
       "id": "AssassinCoinPrefixWarcrySpeed2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1049954,7 +1050000,7 @@
           "speed"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1049976,7 +1050022,7 @@
     {
       "id": "AssassinCoinPrefixWitheredEffect1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050007,7 +1050053,7 @@
           "chaos"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050029,7 +1050075,7 @@
     {
       "id": "AssassinCoinPrefixWitheredEffect2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050060,7 +1050106,7 @@
           "chaos"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050082,7 +1050128,7 @@
     {
       "id": "AssassinCoinPrefixSkillEffectDuration1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050111,7 +1050157,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050133,7 +1050179,7 @@
     {
       "id": "AssassinCoinPrefixSkillEffectDuration2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050162,7 +1050208,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050184,7 +1050230,7 @@
     {
       "id": "AssassinCoinPrefixLifeRecoupForJewel1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050216,7 +1050262,7 @@
           "life"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050238,7 +1050284,7 @@
     {
       "id": "AssassinCoinPrefixLifeRecoupForJewel2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050270,7 +1050316,7 @@
           "life"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050292,7 +1050338,7 @@
     {
       "id": "AssassinCoinPrefixLifeRegenerationRate1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050324,7 +1050370,7 @@
           "life"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050346,7 +1050392,7 @@
     {
       "id": "AssassinCoinPrefixLifeRegenerationRate2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050378,7 +1050424,7 @@
           "life"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050400,7 +1050446,7 @@
     {
       "id": "AssassinCoinPrefixManaRegeneration1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050432,7 +1050478,7 @@
           "mana"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050454,7 +1050500,7 @@
     {
       "id": "AssassinCoinPrefixManaRegeneration2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050486,7 +1050532,7 @@
           "mana"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050508,7 +1050554,7 @@
     {
       "id": "AssassinCoinPrefixMaximumLifeOnKillPercent1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050540,7 +1050586,7 @@
           "life"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050562,7 +1050608,7 @@
     {
       "id": "AssassinCoinPrefixMaximumLifeOnKillPercent2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050594,7 +1050640,7 @@
           "life"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050616,7 +1050662,7 @@
     {
       "id": "AssassinCoinPrefixMaximumManaOnKillPercent1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050648,7 +1050694,7 @@
           "mana"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050670,7 +1050716,7 @@
     {
       "id": "AssassinCoinPrefixMaximumManaOnKillPercent2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050702,7 +1050748,7 @@
           "mana"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050724,7 +1050770,7 @@
     {
       "id": "AssassinCoinPrefixMaximumDarkness1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050753,7 +1050799,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050775,7 +1050821,7 @@
     {
       "id": "AssassinCoinPrefixMaximumDarkness2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050804,7 +1050850,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050826,7 +1050872,7 @@
     {
       "id": "AssassinCoinPrefixMovementSpeedWhileStealth1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050857,7 +1050903,7 @@
           "speed"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050879,7 +1050925,7 @@
     {
       "id": "AssassinCoinPrefixMovementSpeedWhileStealth2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050910,7 +1050956,7 @@
           "speed"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050932,7 +1050978,7 @@
     {
       "id": "AssassinCoinPrefixMovementVelocity1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1050963,7 +1051009,7 @@
           "speed"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1050985,7 +1051031,7 @@
     {
       "id": "AssassinCoinPrefixMovementVelocity2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051016,7 +1051062,7 @@
           "speed"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051038,7 +1051084,7 @@
     {
       "id": "AssassinCoinPrefixStrength1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051069,7 +1051115,7 @@
           "attribute"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051091,7 +1051137,7 @@
     {
       "id": "AssassinCoinPrefixStrength2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051122,7 +1051168,7 @@
           "attribute"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051144,7 +1051190,7 @@
     {
       "id": "AssassinCoinPrefixDexterity1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051175,7 +1051221,7 @@
           "attribute"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051197,7 +1051243,7 @@
     {
       "id": "AssassinCoinPrefixDexterity2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051228,7 +1051274,7 @@
           "attribute"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051250,7 +1051296,7 @@
     {
       "id": "AssassinCoinPrefixIntelligence1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051281,7 +1051327,7 @@
           "attribute"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051303,7 +1051349,7 @@
     {
       "id": "AssassinCoinPrefixIntelligence2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051334,7 +1051380,7 @@
           "attribute"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051356,7 +1051402,7 @@
     {
       "id": "AssassinCoinPrefixDamageWithShades1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051387,7 +1051433,7 @@
           "damage"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051409,7 +1051455,7 @@
     {
       "id": "AssassinCoinPrefixDamageWithShades2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051440,7 +1051486,7 @@
           "damage"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051462,7 +1051508,7 @@
     {
       "id": "AssassinCoinPrefixShadeLife1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051494,7 +1051540,7 @@
           "life"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051516,7 +1051562,7 @@
     {
       "id": "AssassinCoinPrefixShadeLife2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051548,7 +1051594,7 @@
           "life"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051570,7 +1051616,7 @@
     {
       "id": "AssassinCoinPrefixShadeDuration1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051599,7 +1051645,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051621,7 +1051667,7 @@
     {
       "id": "AssassinCoinPrefixShadeDuration2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051650,7 +1051696,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051672,7 +1051718,7 @@
     {
       "id": "AssassinCoinPrefixFreezeDuration1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051701,7 +1051747,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051723,7 +1051769,7 @@
     {
       "id": "AssassinCoinPrefixFreezeDuration2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051752,7 +1051798,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051774,7 +1051820,7 @@
     {
       "id": "AssassinCoinPrefixElectrocuteDuration1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051803,7 +1051849,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051825,7 +1051871,7 @@
     {
       "id": "AssassinCoinPrefixElectrocuteDuration2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051854,7 +1051900,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051876,7 +1051922,7 @@
     {
       "id": "AssassinCoinPrefixPinDuration1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051905,7 +1051951,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051927,7 +1051973,7 @@
     {
       "id": "AssassinCoinPrefixPinDuration2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1051956,7 +1052002,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1051978,7 +1052024,7 @@
     {
       "id": "AssassinCoinPrefixEvasionAppliesToDeflection1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052010,7 +1052056,7 @@
           "evasion"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052032,7 +1052078,7 @@
     {
       "id": "AssassinCoinPrefixEvasionAppliesToDeflection2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052064,7 +1052110,7 @@
           "evasion"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052086,7 +1052132,7 @@
     {
       "id": "AssassinCoinPrefixDamageasExtraFire1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052120,7 +1052166,7 @@
           "fire"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052142,7 +1052188,7 @@
     {
       "id": "AssassinCoinPrefixDamageasExtraFire2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052176,7 +1052222,7 @@
           "fire"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052198,7 +1052244,7 @@
     {
       "id": "AssassinCoinPrefixDamageasExtraCold1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052232,7 +1052278,7 @@
           "cold"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052254,7 +1052300,7 @@
     {
       "id": "AssassinCoinPrefixDamageasExtraCold2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052288,7 +1052334,7 @@
           "cold"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052310,7 +1052356,7 @@
     {
       "id": "AssassinCoinPrefixDamageasExtraLightning1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052344,7 +1052390,7 @@
           "lightning"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052366,7 +1052412,7 @@
     {
       "id": "AssassinCoinPrefixDamageasExtraLightning2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052400,7 +1052446,7 @@
           "lightning"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052422,7 +1052468,7 @@
     {
       "id": "AssassinCoinPrefixFireResistance1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052457,7 +1052503,7 @@
           "resistance"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052479,7 +1052525,7 @@
     {
       "id": "AssassinCoinPrefixFireResistance2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052514,7 +1052560,7 @@
           "resistance"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052536,7 +1052582,7 @@
     {
       "id": "AssassinCoinPrefixColdResistance1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052571,7 +1052617,7 @@
           "resistance"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052593,7 +1052639,7 @@
     {
       "id": "AssassinCoinPrefixColdResistance2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052628,7 +1052674,7 @@
           "resistance"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052650,7 +1052696,7 @@
     {
       "id": "AssassinCoinPrefixLightningResistance1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052685,7 +1052731,7 @@
           "resistance"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052707,7 +1052753,7 @@
     {
       "id": "AssassinCoinPrefixLightningResistance2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052742,7 +1052788,7 @@
           "resistance"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052764,7 +1052810,7 @@
     {
       "id": "AssassinCoinPrefixChaosResistance1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052797,7 +1052843,7 @@
           "resistance"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052819,7 +1052865,7 @@
     {
       "id": "AssassinCoinPrefixChaosResistance2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052852,7 +1052898,7 @@
           "resistance"
         ],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052874,7 +1052920,7 @@
     {
       "id": "AssassinCoinPrefixGloryGeneration1",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052903,7 +1052949,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052925,7 +1052971,7 @@
     {
       "id": "AssassinCoinPrefixGloryGeneration2",
       "generationType": "prefix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1052954,7 +1053000,7 @@
         ],
         "implicit_tags": [],
         "name": "",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1052976,7 +1053022,7 @@
     {
       "id": "AssassinCoinEnterTheDark1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053005,7 +1053051,7 @@
         ],
         "implicit_tags": [],
         "name": "- Enter the Dark",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053027,7 +1053073,7 @@
     {
       "id": "AssassinCoinStrikeTrue1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053056,7 +1053102,7 @@
         ],
         "implicit_tags": [],
         "name": "- Strike True",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053078,7 +1053124,7 @@
     {
       "id": "AssassinCoinNoMercy1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053111,7 +1053157,7 @@
           "ailment"
         ],
         "name": "- No Mercy",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053133,7 +1053179,7 @@
     {
       "id": "AssassinCoinBackStabs1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053162,7 +1053208,7 @@
         ],
         "implicit_tags": [],
         "name": "- Back Stab",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053184,7 +1053230,7 @@
     {
       "id": "AssassinCoinSlinkAway1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053218,7 +1053264,7 @@
         ],
         "implicit_tags": [],
         "name": "- Slink Away",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053245,7 +1053291,7 @@
     {
       "id": "AssassinCoinLurkInTheShadows1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053274,7 +1053320,7 @@
         ],
         "implicit_tags": [],
         "name": "- Lurk in the Shadows",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053296,7 +1053342,7 @@
     {
       "id": "AssassinCoinShademaster1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053325,7 +1053371,7 @@
         ],
         "implicit_tags": [],
         "name": "- Shademaster",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053347,7 +1053393,7 @@
     {
       "id": "AssassinCoinReaper1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053374,7 +1053420,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Reaper",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053396,7 +1053442,7 @@
     {
       "id": "AssassinCoinPointBlank1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053423,7 +1053469,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Point Blank",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053445,7 +1053491,7 @@
     {
       "id": "AssassinCoinWatchHowIDoIt1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053477,7 +1053523,7 @@
           "aura"
         ],
         "name": "- Watch How I Do It",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053499,7 +1053545,7 @@
     {
       "id": "AssassinCoinASolidPlan1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053528,7 +1053574,7 @@
         ],
         "implicit_tags": [],
         "name": "- A Solid Plan",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053550,7 +1053596,7 @@
     {
       "id": "AssassinWhoeverPaysBest1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053579,7 +1053625,7 @@
         ],
         "implicit_tags": [],
         "name": "- Whoever Pays Best",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053601,7 +1053647,7 @@
     {
       "id": "AssassinSuppressingFire1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053628,7 +1053674,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Suppressing Fire",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053650,7 +1053696,7 @@
     {
       "id": "AssassinRightWhereWeWantThem1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053681,7 +1053727,7 @@
           "physical"
         ],
         "name": "- Right Where We Want Them",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053703,7 +1053749,7 @@
     {
       "id": "AssassinRightWhereWeWantThem2",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053730,7 +1053776,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Right Where We Want Them",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053752,7 +1053798,7 @@
     {
       "id": "AssassinPolishThatGear1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053784,7 +1053830,7 @@
           "armour"
         ],
         "name": "- Polish That Gear",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053806,7 +1053852,7 @@
     {
       "id": "AssassinPolishThatGear2",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053833,7 +1053879,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Polish That Gear",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053855,7 +1053901,7 @@
     {
       "id": "AssassinStayLightUseCover1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053884,7 +1053930,7 @@
         ],
         "implicit_tags": [],
         "name": "- Stay Light, Use Cover",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053905,7 +1053951,7 @@
     {
       "id": "AssassinPitilessKiller1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053934,7 +1053980,7 @@
         ],
         "implicit_tags": [],
         "name": "- Pitiless Killer",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1053955,7 +1054001,7 @@
     {
       "id": "AssassinJudgeJuryExecutioner1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1053984,7 +1054030,7 @@
         ],
         "implicit_tags": [],
         "name": "- Judge, Jury and Executioner",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1054005,7 +1054051,7 @@
     {
       "id": "AssassinBolsteringImplants1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1054037,7 +1054083,7 @@
           "gem"
         ],
         "name": "- Bolstering Implants",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1054059,7 +1054105,7 @@
     {
       "id": "AssassinNeurologicalImplants1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1054091,7 +1054137,7 @@
           "gem"
         ],
         "name": "- Neurological Implants",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1054113,7 +1054159,7 @@
     {
       "id": "AssassinMotoricImplants1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1054145,7 +1054191,7 @@
           "gem"
         ],
         "name": "- Motoric Implants",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1054167,7 +1054213,7 @@
     {
       "id": "AssassinAdvancedThaumaturgy1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1054198,7 +1054244,7 @@
           "gem"
         ],
         "name": "- Advanced Thaumaturgy",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1054220,7 +1054266,7 @@
     {
       "id": "AssassinEssenceOfVirtue1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1054249,7 +1054295,7 @@
         ],
         "implicit_tags": [],
         "name": "- Essence of Virtue",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1054270,7 +1054316,7 @@
     {
       "id": "AssassinIntegratedEfficiency1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1054297,7 +1054343,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Integrated Efficiency",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1054319,7 +1054365,7 @@
     {
       "id": "AssassinIntegratedEfficiency2",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1054346,7 +1054392,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Integrated Efficiency",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1054368,7 +1054414,7 @@
     {
       "id": "AssassinIntegratedEfficiency3",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1054395,7 +1054441,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Integrated Efficiency",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1054417,7 +1054463,7 @@
     {
       "id": "AssassinThaumaturgicalInfusion1",
       "generationType": "suffix",
-      "requiredLevel": 76,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1054444,7 +1054490,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Thaumaturgical Infusion",
-        "required_level": 76,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1054466,7 +1054512,7 @@
     {
       "id": "AssassinThaumaturgicalInfusion2",
       "generationType": "suffix",
-      "requiredLevel": 76,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1054493,7 +1054539,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Thaumaturgical Infusion",
-        "required_level": 76,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1054515,7 +1054561,7 @@
     {
       "id": "AssassinThaumaturgicalInfusion3",
       "generationType": "suffix",
-      "requiredLevel": 76,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1054542,7 +1054588,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Thaumaturgical Infusion",
-        "required_level": 76,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1054564,7 +1054610,7 @@
     {
       "id": "AssassinAdaptiveCapability1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1054593,7 +1054639,7 @@
         ],
         "implicit_tags": [],
         "name": "- Adaptive Capability",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1054615,7 +1054661,7 @@
     {
       "id": "AssassinCoinWeaponMasteryRuin1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1054646,7 +1054692,7 @@
           "attack"
         ],
         "name": "- Weapon Mastery: Ruin",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1055127,7 +1055173,7 @@
     {
       "id": "AssassinCoinWeaponMasteryConviction3",
       "generationType": "suffix",
-      "requiredLevel": 76,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1055156,7 +1055202,7 @@
         ],
         "implicit_tags": [],
         "name": "- Weapon Mastery: Conviction",
-        "required_level": 76,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1055178,7 +1055224,7 @@
     {
       "id": "AssassinCoinWeaponMasteryBombardment1",
       "generationType": "suffix",
-      "requiredLevel": 76,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1055207,7 +1055253,7 @@
         ],
         "implicit_tags": [],
         "name": "- Weapon Mastery: Bombardment",
-        "required_level": 76,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1055435,7 +1055481,7 @@
     {
       "id": "AssassinCoinWeaponMasteryConsideration2",
       "generationType": "suffix",
-      "requiredLevel": 79,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1055464,7 +1055510,7 @@
         ],
         "implicit_tags": [],
         "name": "- Weapon Mastery: Consideration",
-        "required_level": 79,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1055537,7 +1055583,7 @@
     {
       "id": "AssassinCoinDefensiveStyles1",
       "generationType": "suffix",
-      "requiredLevel": 76,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1055566,7 +1055612,7 @@
         ],
         "implicit_tags": [],
         "name": "- Defensive Styles",
-        "required_level": 76,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1055588,7 +1055634,7 @@
     {
       "id": "AssassinCoinTheStormLord1",
       "generationType": "suffix",
-      "requiredLevel": 76,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1055622,7 +1055668,7 @@
         ],
         "implicit_tags": [],
         "name": "- The Storm Lord",
-        "required_level": 76,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1055649,7 +1055695,7 @@
     {
       "id": "AssassinCoinFromtheAshes1",
       "generationType": "suffix",
-      "requiredLevel": 76,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1055678,7 +1055724,7 @@
         ],
         "implicit_tags": [],
         "name": "- From the Ashes",
-        "required_level": 76,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1055853,7 +1055899,7 @@
     {
       "id": "AssassinCoinFarShot1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1055880,7 +1055926,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Far Shot",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1055902,7 +1055948,7 @@
     {
       "id": "AssassinCoinEndlessMunitions1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1055931,7 +1055977,7 @@
         ],
         "implicit_tags": [],
         "name": "- Endless Munitions",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1055953,7 +1055999,7 @@
     {
       "id": "AssassinCoinGatheringWinds1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1055982,7 +1056028,7 @@
         ],
         "implicit_tags": [],
         "name": "- Gathering Winds",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056004,7 +1056050,7 @@
     {
       "id": "AssassinCoinCalledShots1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1056033,7 +1056079,7 @@
         ],
         "implicit_tags": [],
         "name": "- Called Shots",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056055,7 +1056101,7 @@
     {
       "id": "AssassinCoinBullseye1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1056082,7 +1056128,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Bullseye",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056104,7 +1056150,7 @@
     {
       "id": "AssassinCoinAvidiy1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1056133,7 +1056179,7 @@
         ],
         "implicit_tags": [],
         "name": "- Avidity",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056155,7 +1056201,7 @@
     {
       "id": "AssassinCoinThrillingChase1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1056182,7 +1056228,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Thrilling Chase",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056204,7 +1056250,7 @@
     {
       "id": "AssassinCoinSustainablePractices1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1056231,7 +1056277,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Sustainable Practices",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056253,7 +1056299,7 @@
     {
       "id": "AssassinCoinOverwhelmingToxicity1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1056285,7 +1056331,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Overwhelming Toxicity",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056312,7 +1056358,7 @@
     {
       "id": "AssassinCoinRelentlessPursuit1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1056341,7 +1056387,7 @@
         ],
         "implicit_tags": [],
         "name": "- Relentless Pursuit",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056363,7 +1056409,7 @@
     {
       "id": "AssassinCoinRunningAssault1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1056394,7 +1056440,7 @@
           "speed"
         ],
         "name": "- Running Assault",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056416,7 +1056462,7 @@
     {
       "id": "AssassinCoinTravellersWisdomDamage1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1056445,7 +1056491,7 @@
         ],
         "implicit_tags": [],
         "name": "- Traveller's Wisdom",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056466,7 +1056512,7 @@
     {
       "id": "AssassinCoinTravellersWisdomDefence1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1056495,7 +1056541,7 @@
         ],
         "implicit_tags": [],
         "name": "- Traveller's Wisdom",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056516,7 +1056562,7 @@
     {
       "id": "AssassinCoinTravellersWisdomCostEfficiency1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1056545,7 +1056591,7 @@
         ],
         "implicit_tags": [],
         "name": "- Traveller's Wisdom",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056566,7 +1056612,7 @@
     {
       "id": "AssassinCoinBrewConcoction1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1056595,7 +1056641,7 @@
         ],
         "implicit_tags": [],
         "name": "- Brew concoction",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056616,7 +1056662,7 @@
     {
       "id": "AssassinCoinEnduringElixers1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1056647,7 +1056693,7 @@
           "flask"
         ],
         "name": "- Enduring Elixirs",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056834,7 +1056880,7 @@
     {
       "id": "AssassinCoinBeidatsGaze1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1056863,7 +1056909,7 @@
         ],
         "implicit_tags": [],
         "name": "- Beidat's Gaze",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056884,7 +1056930,7 @@
     {
       "id": "AssassinCoinBeidatsWill1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1056913,7 +1056959,7 @@
         ],
         "implicit_tags": [],
         "name": "- Beidat's Will",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056934,7 +1056980,7 @@
     {
       "id": "AssassinCoinBeidatsHand1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1056963,7 +1057009,7 @@
         ],
         "implicit_tags": [],
         "name": "- Beidat's Hand",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1056984,7 +1057030,7 @@
     {
       "id": "AssassinCoinPyromanticPact1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057016,7 +1057062,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Pyromantic Pact",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057042,7 +1057088,7 @@
     {
       "id": "AssassinCoinSundertheFlesh1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057074,7 +1057120,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Sunder the Flesh",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057101,7 +1057147,7 @@
     {
       "id": "AssassinCoinVitalitySiphon1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057128,7 +1057174,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Vitality Siphon",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057150,7 +1057196,7 @@
     {
       "id": "AssassinCoinSanguimancy1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057182,7 +1057228,7 @@
           "life"
         ],
         "name": "- Sanguimancy",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057204,7 +1057250,7 @@
     {
       "id": "AssassinCoinWhispersoftheFlesh1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057231,7 +1057277,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Whispers of the Flesh",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057253,7 +1057299,7 @@
     {
       "id": "AssassinCoinGraspingWounds1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057280,7 +1057326,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Grasping Wounds",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057302,7 +1057348,7 @@
     {
       "id": "AssassinCoinCrimsonPower1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057329,7 +1057375,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Crimson Power",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057351,7 +1057397,7 @@
     {
       "id": "AssassinCoinSanguineTides1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057383,7 +1057429,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Sanguine Tides",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057410,7 +1057456,7 @@
     {
       "id": "AssassinCoinBlackenedHeart1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057437,7 +1057483,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Blackened Heart",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057459,7 +1057505,7 @@
     {
       "id": "AssassinCoinNecromanticConduit1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057488,7 +1057534,7 @@
         ],
         "implicit_tags": [],
         "name": "- Necromantic Conduit",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057509,7 +1057555,7 @@
     {
       "id": "AssassinCoinRupturetheSoul1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057541,7 +1057587,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Rupture the Soul",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057568,7 +1057614,7 @@
     {
       "id": "AssassinCoinIncessantCacophony1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057600,7 +1057646,7 @@
           "curse"
         ],
         "name": "- Incessant Cacophony",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057622,7 +1057668,7 @@
     {
       "id": "AssassinCoinCrystallinePhylactory1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057651,7 +1057697,7 @@
         ],
         "implicit_tags": [],
         "name": "- Crystalline Phylactery.",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057672,7 +1057718,7 @@
     {
       "id": "AssassinCoinPriceofPower1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057699,7 +1057745,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Price of Power",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057720,7 +1057766,7 @@
     {
       "id": "AssassinCoinSoullessFormDamageBypassEnergyShield1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057749,7 +1057795,7 @@
         ],
         "implicit_tags": [],
         "name": "- Soulless Form",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057771,7 +1057817,7 @@
     {
       "id": "AssassinCoinSoullessFormManaRecoveryBasedOnLife1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057798,7 +1057844,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Soulless Form",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057820,7 +1057866,7 @@
     {
       "id": "AssassinCoinEternalLife1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057854,7 +1057900,7 @@
           "energy_shield"
         ],
         "name": "- Eternal Life",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057875,7 +1057921,7 @@
     {
       "id": "AssassinCoinTheLesserHarmDamage1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057904,7 +1057950,7 @@
         ],
         "implicit_tags": [],
         "name": "- The Lesser Harm",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057925,7 +1057971,7 @@
     {
       "id": "AssassinCoinTheLesserHarmCritical1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1057954,7 +1058000,7 @@
         ],
         "implicit_tags": [],
         "name": "- The Lesser Harm",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1057975,7 +1058021,7 @@
     {
       "id": "AssassinCoinForcedOutcome1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058012,7 +1058058,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Forced Outcome",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058044,7 +1058090,7 @@
     {
       "id": "AssassinCoinHarmonyWithin1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058077,7 +1058123,7 @@
           "mana"
         ],
         "name": "- Harmony Within",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058099,7 +1058145,7 @@
     {
       "id": "AssassinCoinUnnammedHeartwoodMaximumTotem1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058128,7 +1058174,7 @@
         ],
         "implicit_tags": [],
         "name": "- Unnamed Heartwood",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058150,7 +1058196,7 @@
     {
       "id": "AssassinCoinUnnammedHeartwoodTotemCostEfficiency1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058179,7 +1058225,7 @@
         ],
         "implicit_tags": [],
         "name": "- Unnamed Heartwood",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058201,7 +1058247,7 @@
     {
       "id": "AssassinCoinUnnammedHeartwoodCombined1",
       "generationType": "suffix",
-      "requiredLevel": 79,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058235,7 +1058281,7 @@
         ],
         "implicit_tags": [],
         "name": "- Unnamed Heartwood",
-        "required_level": 79,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058262,7 +1058308,7 @@
     {
       "id": "AssassinCoinSacredFlow1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058289,7 +1058335,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Sacred Flow",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058311,7 +1058357,7 @@
     {
       "id": "AssassinCoinDruidicChampion1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058340,7 +1058386,7 @@
         ],
         "implicit_tags": [],
         "name": "- Druidic Champion",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058361,7 +1058407,7 @@
     {
       "id": "AssassinCoinFuriousWellspring1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058390,7 +1058436,7 @@
         ],
         "implicit_tags": [],
         "name": "- Furious Wellspring",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058412,7 +1058458,7 @@
     {
       "id": "AssassinCoinReactiveGrowth1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058449,7 +1058495,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Reactive Growth",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058481,7 +1058527,7 @@
     {
       "id": "AssassinCoinAvatarofEvolution1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058510,7 +1058556,7 @@
         ],
         "implicit_tags": [],
         "name": "- Avatar of Evolution",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058531,7 +1058577,7 @@
     {
       "id": "AssassinCoinTurningoftheSeasonsDamageAsRandomElement1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058564,7 +1058610,7 @@
           "elemental"
         ],
         "name": "- Turning of the Seasons",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058586,7 +1058632,7 @@
     {
       "id": "AssassinCoinTurningoftheSeasonsExposure1",
       "generationType": "suffix",
-      "requiredLevel": 76,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058620,7 +1058666,7 @@
         ],
         "implicit_tags": [],
         "name": "- Turning of the Seasons",
-        "required_level": 76,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058647,7 +1058693,7 @@
     {
       "id": "AssassinCoinForceofWill1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058674,7 +1058720,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Force of Will",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058695,7 +1058741,7 @@
     {
       "id": "AssassinCoinRefractedInfusion1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058722,7 +1058768,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Refracted Infusion",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058744,7 +1058790,7 @@
     {
       "id": "AssassinCoinStrikeTwice1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058777,7 +1058823,7 @@
           "ailment"
         ],
         "name": "- Strike Twice",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058799,7 +1058845,7 @@
     {
       "id": "AssassinCoinShaperofStorms1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058832,7 +1058878,7 @@
           "ailment"
         ],
         "name": "- Shaper of Storms",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058854,7 +1058900,7 @@
     {
       "id": "AssassinCoinHeavySnows1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058887,7 +1058933,7 @@
           "ailment"
         ],
         "name": "- Heavy Snows",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058909,7 +1058955,7 @@
     {
       "id": "AssassinCoinShaperofWinter1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058942,7 +1058988,7 @@
           "ailment"
         ],
         "name": "- Shaper of Winter",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1058964,7 +1059010,7 @@
     {
       "id": "AssassinCoinStormsRecollectionRemnantReach1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1058998,7 +1059044,7 @@
         ],
         "implicit_tags": [],
         "name": "- Storm's Recollection",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059025,7 +1059071,7 @@
     {
       "id": "AssassinCoinStormsRecollectionRemnantEffect1",
       "generationType": "suffix",
-      "requiredLevel": 79,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059054,7 +1059100,7 @@
         ],
         "implicit_tags": [],
         "name": "- Storm's Recollection",
-        "required_level": 79,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059076,7 +1059122,7 @@
     {
       "id": "AssassinCoinMuliplyingSquallsFireLimit1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059105,7 +1059151,7 @@
         ],
         "implicit_tags": [],
         "name": "- Multiplying Squalls",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059127,7 +1059173,7 @@
     {
       "id": "AssassinCoinMuliplyingSquallsColdLimit1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059156,7 +1059202,7 @@
         ],
         "implicit_tags": [],
         "name": "- Multiplying Squalls",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059178,7 +1059224,7 @@
     {
       "id": "AssassinCoinMuliplyingSquallsLightningLimit1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059207,7 +1059253,7 @@
         ],
         "implicit_tags": [],
         "name": "- Multiplying Squalls",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059229,7 +1059275,7 @@
     {
       "id": "AssassinCoinApexoftheMoment1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059256,7 +1059302,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Apex of the Moment",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059278,7 +1059324,7 @@
     {
       "id": "AssassinCoinNowandAgainEcho1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059305,7 +1059351,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Now and Again",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059327,7 +1059373,7 @@
     {
       "id": "AssassinCoinNowandAgainRepeat1",
       "generationType": "suffix",
-      "requiredLevel": 76,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059359,7 +1059405,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Now and Again",
-        "required_level": 76,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059386,7 +1059432,7 @@
     {
       "id": "AssassinCoinQuicksandHourglass1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059415,7 +1059461,7 @@
         ],
         "implicit_tags": [],
         "name": "- Quicksand Hourglass",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059436,7 +1059482,7 @@
     {
       "id": "AssassinCoinBaryaofRhuzan1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059465,7 +1059511,7 @@
         ],
         "implicit_tags": [],
         "name": "- Barya of Ruzhan",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059486,7 +1059532,7 @@
     {
       "id": "AssassinCoinRhuzansTrap1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059515,7 +1059561,7 @@
         ],
         "implicit_tags": [],
         "name": "- Ruzhan's Gambit",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059536,7 +1059582,7 @@
     {
       "id": "AssassinCoinRhuzansReckoning1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059565,7 +1059611,7 @@
         ],
         "implicit_tags": [],
         "name": "- Ruzhan's Reckoning",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059586,7 +1059632,7 @@
     {
       "id": "AssassinCoinBaryaofKelari1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059615,7 +1059661,7 @@
         ],
         "implicit_tags": [],
         "name": "- Barya of Kelari",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059636,7 +1059682,7 @@
     {
       "id": "AssassinCoinKelarisMalediction1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059665,7 +1059711,7 @@
         ],
         "implicit_tags": [],
         "name": "- Kelari's Malediction",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059687,7 +1059733,7 @@
     {
       "id": "AssassinCoinKelarisJudgement1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059716,7 +1059762,7 @@
         ],
         "implicit_tags": [],
         "name": "- Kelari's Judgement",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059738,7 +1059784,7 @@
     {
       "id": "AssassinCoinBaryaofNavira1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059767,7 +1059813,7 @@
         ],
         "implicit_tags": [],
         "name": "- Barya of Navira",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059788,7 +1059834,7 @@
     {
       "id": "AssassinCoinNavirasFracturing1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059817,7 +1059863,7 @@
         ],
         "implicit_tags": [],
         "name": "- Navira's Fracturing",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059838,7 +1059884,7 @@
     {
       "id": "AssassinCoinNavirasWell1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059870,7 +1059916,7 @@
           "energy_shield"
         ],
         "name": "- Navira's Well",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059892,7 +1059938,7 @@
     {
       "id": "AssassinCoinNavirasOasis1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059921,7 +1059967,7 @@
         ],
         "implicit_tags": [],
         "name": "- Navira's Oasis",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059943,7 +1059989,7 @@
     {
       "id": "AssassinCoinTheFourthTeachingRechargeRate1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1059970,7 +1060016,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- The Fourth Teaching",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1059992,7 +1060038,7 @@
     {
       "id": "AssassinCoinTheFourthTeachingBaseRechargeTime1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060019,7 +1060065,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- The Fourth Teaching",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060041,7 +1060087,7 @@
     {
       "id": "AssassinCoinSacredRituals1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060068,7 +1060114,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Sacred Rituals",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060090,7 +1060136,7 @@
     {
       "id": "AssassinCoinVarashtasIntuition1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060119,7 +1060165,7 @@
         ],
         "implicit_tags": [],
         "name": "- Varashta's Intuition",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060140,7 +1060186,7 @@
     {
       "id": "AssassinCoinAzmeriBrew1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060167,7 +1060213,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Azmeri Brew",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060189,7 +1060235,7 @@
     {
       "id": "AssassinCoinAzmeriBrew2",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060216,7 +1060262,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Azmeri Brew",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060238,7 +1060284,7 @@
     {
       "id": "AssassinCoinIntricateSigils1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060269,7 +1060315,7 @@
           "charm"
         ],
         "name": "- Intricate Sigils",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060291,7 +1060337,7 @@
     {
       "id": "AssassinCoinWildwoodPersistence1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060318,7 +1060364,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Wildwood Persistence",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060340,7 +1060386,7 @@
     {
       "id": "AssassinCoinWildwoodPersistence2",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060373,7 +1060419,7 @@
           "ailment"
         ],
         "name": "- Wildwood Persistence",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060395,7 +1060441,7 @@
     {
       "id": "AssassinCoinMysticAttunement1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060422,7 +1060468,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Mystic Attunement",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060444,7 +1060490,7 @@
     {
       "id": "AssassinCoinIdolatry1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060471,7 +1060517,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Idolatry",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060493,7 +1060539,7 @@
     {
       "id": "AssassinCoinIdolatry2",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060520,7 +1060566,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Idolatry",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060542,7 +1060588,7 @@
     {
       "id": "AssassinCoinCathasBalance1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060569,7 +1060615,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- The Catha's Balance",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060591,7 +1060637,7 @@
     {
       "id": "AssassinCoinPenetrate1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060618,7 +1060664,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Penetrate",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060640,7 +1060686,7 @@
     {
       "id": "AssassinCoinThreadsOfChaos1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060674,7 +1060720,7 @@
           "lightning"
         ],
         "name": "- Threads of Chaos",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060696,7 +1060742,7 @@
     {
       "id": "AssassinCoinIntoTheBreach1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060725,7 +1060771,7 @@
         ],
         "implicit_tags": [],
         "name": "- Into The Breach",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060747,7 +1060793,7 @@
     {
       "id": "AssassinCoinLucidDreaming1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060776,7 +1060822,7 @@
         ],
         "implicit_tags": [],
         "name": "- Lucid Dreaming",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060798,7 +1060844,7 @@
     {
       "id": "AssassinCoinChayulasGift1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060827,7 +1060873,7 @@
         ],
         "implicit_tags": [],
         "name": "- Chayulas Gift",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060849,7 +1060895,7 @@
     {
       "id": "AssassinCoinChayulasGift2",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060882,7 +1060928,7 @@
           "resistance"
         ],
         "name": "- Chayulas Gift",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060904,7 +1060950,7 @@
     {
       "id": "AssassinCoinSapOfNightmares1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060936,7 +1060982,7 @@
           "mana"
         ],
         "name": "- Sap of Nightmares",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1060958,7 +1061004,7 @@
     {
       "id": "AssassinCoinSapOfNightmares2",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1060990,7 +1061036,7 @@
           "life"
         ],
         "name": "- Sap of Nightmares",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061012,7 +1061058,7 @@
     {
       "id": "AssassinCoinSapOfNightmares3",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061041,7 +1061087,7 @@
         ],
         "implicit_tags": [],
         "name": "- Sap of Nightmares",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061062,7 +1061108,7 @@
     {
       "id": "AssassinCoinHeraldOfTheDreamer1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061093,7 +1061139,7 @@
           "damage"
         ],
         "name": "- Herald of the Dreamer",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061115,7 +1061161,7 @@
     {
       "id": "AssassinCoinKeeperOfTheFlame1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061148,7 +1061194,7 @@
           "minion"
         ],
         "name": "- Keeper of the Flame",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061170,7 +1061216,7 @@
     {
       "id": "AssassinCoinDreamersPath1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061201,7 +1061247,7 @@
           "minion"
         ],
         "name": "- Dreamer's Path",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061223,7 +1061269,7 @@
     {
       "id": "AssassinCoinGraspOfTheVoid1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061254,7 +1061300,7 @@
           "damage"
         ],
         "name": "- Grasp of the Void",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061276,7 +1061322,7 @@
     {
       "id": "AssassinCoinGraspOfTheVoid2",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061305,7 +1061351,7 @@
         ],
         "implicit_tags": [],
         "name": "- Grasp of the Void",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061327,7 +1061373,7 @@
     {
       "id": "AssassinCoinWayOfTheStonefist1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061359,7 +1061405,7 @@
           "attack"
         ],
         "name": "- Way of the Stonefist",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061381,7 +1061427,7 @@
     {
       "id": "AssassinCoinMartialMaster1",
       "generationType": "suffix",
-      "requiredLevel": 78,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061412,7 +1061458,7 @@
           "attack"
         ],
         "name": "- Martial Master",
-        "required_level": 78,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061434,7 +1061480,7 @@
     {
       "id": "AssassinCoinMartialMaster2",
       "generationType": "suffix",
-      "requiredLevel": 78,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061463,7 +1061509,7 @@
         ],
         "implicit_tags": [],
         "name": "- Martial Master",
-        "required_level": 78,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061485,7 +1061531,7 @@
     {
       "id": "AssassinCoinMartialAdept1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061514,7 +1061560,7 @@
         ],
         "implicit_tags": [],
         "name": "- Martial Addept",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061536,7 +1061582,7 @@
     {
       "id": "AssassinCoinWayOfTheMountain1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061565,7 +1061611,7 @@
         ],
         "implicit_tags": [],
         "name": "- Way of the Mountain",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061587,7 +1061633,7 @@
     {
       "id": "AssassinCoinRunicMeridians1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061626,7 +1061672,7 @@
           "resistance"
         ],
         "name": "- Runic Meridians",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061648,7 +1061694,7 @@
     {
       "id": "AssassinCoinHollowFocus1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061677,7 +1061723,7 @@
         ],
         "implicit_tags": [],
         "name": "- Hollow Focus",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061699,7 +1061745,7 @@
     {
       "id": "AssassinCoinHollowResonance1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061728,7 +1061774,7 @@
         ],
         "implicit_tags": [],
         "name": "- Hollow Resonance",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061749,7 +1061795,7 @@
     {
       "id": "AssassinCoinHollowForm1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061778,7 +1061824,7 @@
         ],
         "implicit_tags": [],
         "name": "- Hollow Form",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061800,7 +1061846,7 @@
     {
       "id": "AssassinCoinHollowForm2",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061831,7 +1061877,7 @@
           "damage"
         ],
         "name": "- Hollow Form",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061853,7 +1061899,7 @@
     {
       "id": "AssassinCoinIAmTheThunder1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061887,7 +1061933,7 @@
           "lightning"
         ],
         "name": "- I am the Thunder",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061909,7 +1061955,7 @@
     {
       "id": "AssassinCoinIAmTheThunder2",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061941,7 +1061987,7 @@
           "lightning"
         ],
         "name": "- I am the Thunder",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1061963,7 +1062009,7 @@
     {
       "id": "AssassinCoinIAmTheBlizzard1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1061997,7 +1062043,7 @@
           "cold"
         ],
         "name": "- I am the Blizzard",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062019,7 +1062065,7 @@
     {
       "id": "AssassinCoinIAmTheBlizzard2",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062052,7 +1062098,7 @@
           "ailment"
         ],
         "name": "- I am the Blizzard",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062074,7 +1062120,7 @@
     {
       "id": "AssassinCoinUnboundAvatar1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062110,7 +1062156,7 @@
           "lightning"
         ],
         "name": "- Unbound Avatar",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062132,7 +1062178,7 @@
     {
       "id": "AssassinCoinUnboundAvatar2",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062163,7 +1062209,7 @@
           "ailment"
         ],
         "name": "- Unbound Avatar",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062185,7 +1062231,7 @@
     {
       "id": "AssassinCoinMeditate1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062217,7 +1062263,7 @@
           "energy_shield"
         ],
         "name": "- Meditate",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062239,7 +1062285,7 @@
     {
       "id": "AssassinCoinLeadMeThroughGrace1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062268,7 +1062314,7 @@
         ],
         "implicit_tags": [],
         "name": "- Lead me through Grace",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062290,7 +1062336,7 @@
     {
       "id": "AssassinCoinProtectMeFromHarm1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062323,7 +1062369,7 @@
           "evasion"
         ],
         "name": "- Protect me from Harm",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062345,7 +1062391,7 @@
     {
       "id": "AssassinCoinTheSoulSpringsEternal1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062374,7 +1062420,7 @@
         ],
         "implicit_tags": [],
         "name": "- The Soul Springs Eternal",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062396,7 +1062442,7 @@
     {
       "id": "AssassinCoinTheSoulSpringsEternal2",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062425,7 +1062471,7 @@
         ],
         "implicit_tags": [],
         "name": "- The Soul Springs Eternal",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062447,7 +1062493,7 @@
     {
       "id": "AssassinCoinSunderMyEnemies1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062476,7 +1062522,7 @@
         ],
         "implicit_tags": [],
         "name": "- Sunder my Enemies",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062498,7 +1062544,7 @@
     {
       "id": "AssassinCoinElementalExpression1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062529,7 +1062575,7 @@
           "attribute"
         ],
         "name": "- Elemental Expression",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062551,7 +1062597,7 @@
     {
       "id": "AssassinCoinElementalExpression2",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062582,7 +1062628,7 @@
           "attribute"
         ],
         "name": "- Elemental Expression",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062604,7 +1062650,7 @@
     {
       "id": "AssassinCoinElementalExpression3",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062635,7 +1062681,7 @@
           "attribute"
         ],
         "name": "- Elemental Expression",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062657,7 +1062703,7 @@
     {
       "id": "AssassinCoinElementalExpression4",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062690,7 +1062736,7 @@
           "caster"
         ],
         "name": "- Elemental Expression",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062712,7 +1062758,7 @@
     {
       "id": "AssassinCoinStoneSkin1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062739,7 +1062785,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Stone Skin",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062761,7 +1062807,7 @@
     {
       "id": "AssassinCoinMysteriousLineage1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062793,7 +1062839,7 @@
           "life"
         ],
         "name": "- Mysterious Lineage",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062815,7 +1062861,7 @@
     {
       "id": "AssassinCoinColossalCapacity1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062844,7 +1062890,7 @@
         ],
         "implicit_tags": [],
         "name": "- Colossal Capacity",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062865,7 +1062911,7 @@
     {
       "id": "AssassinCoinHulkingForm1",
       "generationType": "suffix",
-      "requiredLevel": 79,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062892,7 +1062938,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Hulking Form",
-        "required_level": 79,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062914,7 +1062960,7 @@
     {
       "id": "AssassinCoinCrushingImpacts1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062941,7 +1062987,7 @@
         "groups": [],
         "implicit_tags": [],
         "name": "- Crushing Impacts",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1062963,7 +1063009,7 @@
     {
       "id": "AssassinCoinMountainsplitter1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1062992,7 +1063038,7 @@
         ],
         "implicit_tags": [],
         "name": "- Mountainsplitter",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063014,7 +1063060,7 @@
     {
       "id": "AssassinCoinEarthbreaker1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063043,7 +1063089,7 @@
         ],
         "implicit_tags": [],
         "name": "- Earthbreaker",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063065,7 +1063111,7 @@
     {
       "id": "AssassinCoinAncestralEmpowerment1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063094,7 +1063140,7 @@
         ],
         "implicit_tags": [],
         "name": "- Ancestral Empowerment",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063116,7 +1063162,7 @@
     {
       "id": "AssassinCoinAnvilsWeight1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063145,7 +1063191,7 @@
         ],
         "implicit_tags": [],
         "name": "- Anvil's Weight",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063167,7 +1063213,7 @@
     {
       "id": "AssassinCoinImpodingImpacts1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063198,7 +1063244,7 @@
           "physical"
         ],
         "name": "- Imploding Impacts",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063220,7 +1063266,7 @@
     {
       "id": "AssassinCoinAnsweredCall1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063249,7 +1063295,7 @@
         ],
         "implicit_tags": [],
         "name": "- Answered Call",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063270,7 +1063316,7 @@
     {
       "id": "AssassinCoinWoodenWall1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063299,7 +1063345,7 @@
         ],
         "implicit_tags": [],
         "name": "- Wooden Wall",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063321,7 +1063367,7 @@
     {
       "id": "AssassinCoinJadeHeritage1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063352,7 +1063398,7 @@
           "physical"
         ],
         "name": "- Jade Heritage",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063374,7 +1063420,7 @@
     {
       "id": "AssassinCoinRenlysTraining1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063403,7 +1063449,7 @@
         ],
         "implicit_tags": [],
         "name": "- Renly's Training",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063425,7 +1063471,7 @@
     {
       "id": "AssassinCoinTurtleCharm1",
       "generationType": "suffix",
-      "requiredLevel": 75,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063456,7 +1063502,7 @@
           "block"
         ],
         "name": "- Turtle Charm",
-        "required_level": 75,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063478,7 +1063524,7 @@
     {
       "id": "AssassinCoinWarcallersBellow1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063507,7 +1063553,7 @@
         ],
         "implicit_tags": [],
         "name": "- Warcaller's Bellow",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063529,7 +1063575,7 @@
     {
       "id": "AssassinCoinTemperWeapon1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063561,7 +1063607,7 @@
           "attack"
         ],
         "name": "- Temper Weapon",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063583,7 +1063629,7 @@
     {
       "id": "AssassinCoinCoalStoker1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063622,7 +1063668,7 @@
           "resistance"
         ],
         "name": "- Coal Stoker",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063644,7 +1063690,7 @@
     {
       "id": "AssassinCoinForgedInFlame1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063675,7 +1063721,7 @@
           "resistance"
         ],
         "name": "- Forged in Flame",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063697,7 +1063743,7 @@
     {
       "id": "AssassinCoinFireSpellOnHit1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063726,7 +1063772,7 @@
         ],
         "implicit_tags": [],
         "name": "- Fire Spell On Hit",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063747,7 +1063793,7 @@
     {
       "id": "AssassinCoinManifestWeapon1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063780,7 +1063826,7 @@
           "minion"
         ],
         "name": "- Manifest Weapon",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063802,7 +1063848,7 @@
     {
       "id": "AssassinCoinSmithsMasterwork1",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063834,7 +1063880,7 @@
           "armour"
         ],
         "name": "- Smith's Masterwork",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063856,7 +1063902,7 @@
     {
       "id": "AssassinCoinSmithsMasterwork2",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063888,7 +1063934,7 @@
           "evasion"
         ],
         "name": "- Smith's Masterwork",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
@@ -1063910,7 +1063956,7 @@
     {
       "id": "AssassinCoinSmithsMasterwork3",
       "generationType": "suffix",
-      "requiredLevel": 0,
+      "requiredLevel": 1,
       "domain": "assassin_coin",
       "group": "",
       "stats": [
@@ -1063942,7 +1063988,7 @@
           "energy_shield"
         ],
         "name": "- Smith's Masterwork",
-        "required_level": 0,
+        "required_level": 1,
         "spawn_weights": [
           {
             "tag": "default",
