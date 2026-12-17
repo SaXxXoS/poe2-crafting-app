@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://repoe-fork.github.io/poe2",
-  "generatedAt": "2026-12-16T15:25:45.475Z",
+  "generatedAt": "2026-12-17T10:59:20.710Z",
   "count": 85,
   "pools": [
     {
@@ -180868,9 +180868,6 @@
               "ColdDamageTakenAsFire": {
                 "AssassinCoinAlteredFleshColdToFire1": 1
               },
-              "AssassinCoinPyromanticPact": {
-                "AssassinCoinPyromanticPact1": 1
-              },
               "AssassinCoinSunderTheFlesh": {
                 "AssassinCoinSundertheFlesh1": 1
               },
@@ -181013,7 +181010,7 @@
               "ManaFlaskAppliesToLife": {
                 "AssassinCoinAzmeriBrew2": 1
               },
-              "CharmSlots": {
+              "GlobalAdditionalCharm": {
                 "AssassinCoinIntricateSigils1": 1
               },
               "LifeRecoveryPerMissingLife": {

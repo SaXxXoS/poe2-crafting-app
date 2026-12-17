@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://repoe-fork.github.io/poe2",
-  "generatedAt": "2026-12-16T15:25:45.249Z",
+  "generatedAt": "2026-12-17T10:59:20.576Z",
   "count": 5921,
   "bases": [
     {
@@ -276702,21 +276702,21 @@
         "armour",
         "default"
       ],
-      "dropLevel": 40,
+      "dropLevel": 48,
       "requirements": {
-        "dexterity": 54,
+        "dexterity": 65,
         "intelligence": 0,
-        "level": 40,
+        "level": 48,
         "strength": 0
       },
       "properties": {
         "evasion": {
-          "max": 113,
-          "min": 113
+          "max": 133,
+          "min": 133
         },
         "ward": {
-          "max": 28,
-          "min": 28
+          "max": 33,
+          "min": 33
         }
       },
       "implicits": [],
@@ -276724,7 +276724,7 @@
       "height": 0,
       "raw": {
         "domain": "item",
-        "drop_level": 40,
+        "drop_level": 48,
         "implicits": [],
         "inventory_height": 2,
         "inventory_width": 2,
@@ -276733,12 +276733,12 @@
         "name": "Runemastered Studded Boots",
         "properties": {
           "evasion": {
-            "max": 113,
-            "min": 113
+            "max": 133,
+            "min": 133
           },
           "ward": {
-            "max": 28,
-            "min": 28
+            "max": 33,
+            "min": 33
           }
         },
         "release_state": "released",
@@ -276755,9 +276755,9 @@
           "id": "FourBootsDex4"
         },
         "requirements": {
-          "dexterity": 54,
+          "dexterity": 65,
           "intelligence": 0,
-          "level": 40,
+          "level": 48,
           "strength": 0
         }
       }
@@ -288203,7 +288203,7 @@
     },
     {
       "id": "Metadata/Items/Currency/ConquerorsReforgeWeaponModTier",
-      "nameEn": "Crimson Copper",
+      "nameEn": "Sanguar Resin",
       "itemClass": "StackableCurrency",
       "tags": [
         "currency",
@@ -288228,7 +288228,7 @@
         "inventory_width": 1,
         "inherits_from": "Metadata/Items/Currency/StackableCurrency",
         "item_class": "StackableCurrency",
-        "name": "Crimson Copper",
+        "name": "Sanguar Resin",
         "properties": {
           "description": "Apply an [UpgradingForgemark|Upgrading Forgemark] to a modifier of your choice on a Weapon or [Quiver], allowing you to upgrade the tier of the modifier at the Reforging Bench",
           "directions": "Right click this item then left click a weapon or quiver to apply it.",
@@ -288241,7 +288241,7 @@
           "default"
         ],
         "visual_identity": {
-          "dds_file": "Art/2DItems/Currency/ConquerorsofWraeclast/CrimsonCopper.dds",
+          "dds_file": "Art/2DItems/Currency/ConquerorsofWraeclast/SanguarResin.dds",
           "id": "ConquerorsReforgeWeaponModTier_"
         }
       }
@@ -288383,7 +288383,7 @@
     },
     {
       "id": "Metadata/Items/Currency/ConquerorsReforgeArmourModTier",
-      "nameEn": "Crimson Leather",
+      "nameEn": "Sanguar Thread",
       "itemClass": "StackableCurrency",
       "tags": [
         "currency",
@@ -288408,7 +288408,7 @@
         "inventory_width": 1,
         "inherits_from": "Metadata/Items/Currency/StackableCurrency",
         "item_class": "StackableCurrency",
-        "name": "Crimson Leather",
+        "name": "Sanguar Thread",
         "properties": {
           "description": "Apply an [UpgradingForgemark|Upgrading Forgemark] to a modifier of your choice on an [EquipArmour|Armour] or Belt, allowing you to upgrade the tier of the modifier at the Reforging Bench",
           "directions": "Right click this item then left click an armour or belt to apply it.",
@@ -288421,7 +288421,7 @@
           "default"
         ],
         "visual_identity": {
-          "dds_file": "Art/2DItems/Currency/ConquerorsofWraeclast/CrimsonLeather.dds",
+          "dds_file": "Art/2DItems/Currency/ConquerorsofWraeclast/SanguarThread.dds",
           "id": "ConquerorsReforgeArmourModTier"
         }
       }
@@ -288563,7 +288563,7 @@
     },
     {
       "id": "Metadata/Items/Currency/ConquerorsReforgeJewelleryModTier",
-      "nameEn": "Crimson Silver",
+      "nameEn": "Sanguar Oil",
       "itemClass": "StackableCurrency",
       "tags": [
         "currency",
@@ -288588,7 +288588,7 @@
         "inventory_width": 1,
         "inherits_from": "Metadata/Items/Currency/StackableCurrency",
         "item_class": "StackableCurrency",
-        "name": "Crimson Silver",
+        "name": "Sanguar Oil",
         "properties": {
           "description": "Apply an [UpgradingForgemark|Upgrading Forgemark] to a modifier of your choice on an Amulet or Ring, allowing you to upgrade the tier of the modifier at the Reforging Bench",
           "directions": "Right click this item then left click an amulet or ring to apply it.",
@@ -288601,7 +288601,7 @@
           "default"
         ],
         "visual_identity": {
-          "dds_file": "Art/2DItems/Currency/ConquerorsofWraeclast/CrimsonSilver.dds",
+          "dds_file": "Art/2DItems/Currency/ConquerorsofWraeclast/SanguarOil.dds",
           "id": "ConquerorsReforgeJewelleryModTier"
         }
       }
@@ -289149,7 +289149,7 @@
     },
     {
       "id": "Metadata/Items/QuestItems/Gallows/Conquerors/CrimsonIron",
-      "nameEn": "Crimson Copper",
+      "nameEn": "Sanguar Resin",
       "itemClass": "QuestItem",
       "tags": [
         "quest_item",
@@ -289170,7 +289170,7 @@
         "inventory_width": 1,
         "inherits_from": "Metadata/Items/QuestItems/AbstractQuestItem",
         "item_class": "QuestItem",
-        "name": "Crimson Copper",
+        "name": "Sanguar Resin",
         "properties": {},
         "release_state": "released",
         "tags": [
@@ -289179,14 +289179,14 @@
           "default"
         ],
         "visual_identity": {
-          "dds_file": "Art/2DItems/Currency/ConquerorsofWraeclast/CrimsonCopper.dds",
+          "dds_file": "Art/2DItems/Currency/ConquerorsofWraeclast/SanguarResin.dds",
           "id": "ConquerorsReforgeWeaponModTier_"
         }
       }
     },
     {
       "id": "Metadata/Items/Currency/ConquerorsReforgeWeaponLowQuest",
-      "nameEn": "Crimson Copper",
+      "nameEn": "Sanguar Resin",
       "itemClass": "StackableCurrency",
       "tags": [
         "currency",
@@ -289211,7 +289211,7 @@
         "inventory_width": 1,
         "inherits_from": "Metadata/Items/Currency/StackableCurrency",
         "item_class": "StackableCurrency",
-        "name": "Crimson Copper",
+        "name": "Sanguar Resin",
         "properties": {
           "description": "Apply an [UpgradingForgemark|Upgrading Forgemark] to a modifier of your choice on a Weapon or [Quiver], allowing you to upgrade the tier of the modifier at the Reforging Bench",
           "directions": "Right click this item then left click a weapon or quiver to apply it.",
@@ -289224,7 +289224,7 @@
           "default"
         ],
         "visual_identity": {
-          "dds_file": "Art/2DItems/Currency/ConquerorsofWraeclast/CrimsonCopper.dds",
+          "dds_file": "Art/2DItems/Currency/ConquerorsofWraeclast/SanguarResin.dds",
           "id": "ConquerorsReforgeWeaponModTier_"
         }
       }

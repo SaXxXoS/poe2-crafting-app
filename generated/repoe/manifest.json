@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T15:25:45.501Z",
+  "generatedAt": "2026-12-17T10:59:20.747Z",
   "source": {
     "root": "https://repoe-fork.github.io/poe2",
     "files": {
       "baseItems": {
         "url": "https://repoe-fork.github.io/poe2/base_items.min.json",
-        "bytes": 3339216,
-        "sha256": "cf6aed517c5380a1db83e53ca60b4f90dccfcfbffa70f2017b65788e7ce6617c"
+        "bytes": 3339202,
+        "sha256": "ce60b1216172fd108eb8ac4e975b42cd05c98d5ec47be7e79cc0da44c4a627df"
       },
       "mods": {
         "url": "https://repoe-fork.github.io/poe2/mods.min.json",
-        "bytes": 9624328,
-        "sha256": "1f20c5868940455d98385c8405f8babaa4a21d7dba617ba62cc58f6b6f893625"
+        "bytes": 9625265,
+        "sha256": "4ca69f94f02ea5257cf91410ebbe124638d439abb66a80a6e2cd53346adb51dc"
       },
       "modsByBase": {
         "url": "https://repoe-fork.github.io/poe2/mods_by_base.min.json",
-        "bytes": 4293159,
-        "sha256": "1409fb5c5e0a794ce938d8c6254fb6c3a00115eed87590dc1d9ffc3fe5a67cf3"
+        "bytes": 4293107,
+        "sha256": "61418c3e7df83195d5c24ba6176599e7ac6498d7bed278c119a283b064999fdc"
       },
       "itemClasses": {
         "url": "https://repoe-fork.github.io/poe2/item_classes.min.json",
@@ -33,7 +33,7 @@
   },
   "counts": {
     "bases": 5921,
-    "mods": 18697,
+    "mods": 18698,
     "modPools": 85,
     "poolBaseMatches": 0,
     "poolModReferences": 0,
