@@ -61658,8 +61658,8 @@
       "technicalStats": [
         {
           "id": "spell_damage_+%",
-          "max": 14,
-          "min": 9
+          "max": 18,
+          "min": 14
         }
       ],
       "sourceId": "SpellDamage1",
@@ -61699,8 +61699,8 @@
       "technicalStats": [
         {
           "id": "spell_damage_+%",
-          "max": 20,
-          "min": 15
+          "max": 23,
+          "min": 19
         }
       ],
       "sourceId": "SpellDamage2",
@@ -61740,8 +61740,8 @@
       "technicalStats": [
         {
           "id": "spell_damage_+%",
-          "max": 26,
-          "min": 21
+          "max": 28,
+          "min": 24
         }
       ],
       "sourceId": "SpellDamage3",
@@ -61781,8 +61781,8 @@
       "technicalStats": [
         {
           "id": "spell_damage_+%",
-          "max": 32,
-          "min": 27
+          "max": 34,
+          "min": 29
         }
       ],
       "sourceId": "SpellDamage4",
@@ -61822,8 +61822,8 @@
       "technicalStats": [
         {
           "id": "spell_damage_+%",
-          "max": 38,
-          "min": 33
+          "max": 41,
+          "min": 35
         }
       ],
       "sourceId": "SpellDamage5",
@@ -61863,8 +61863,8 @@
       "technicalStats": [
         {
           "id": "spell_damage_+%",
-          "max": 45,
-          "min": 39
+          "max": 48,
+          "min": 42
         }
       ],
       "sourceId": "SpellDamage6",
@@ -63661,8 +63661,8 @@
       "technicalStats": [
         {
           "id": "fire_damage_+%",
-          "max": 12,
-          "min": 8
+          "max": 14,
+          "min": 12
         }
       ],
       "sourceId": "FireDamagePercent1",
@@ -63702,8 +63702,8 @@
       "technicalStats": [
         {
           "id": "fire_damage_+%",
-          "max": 17,
-          "min": 13
+          "max": 18,
+          "min": 15
         }
       ],
       "sourceId": "FireDamagePercent2",
@@ -63743,8 +63743,8 @@
       "technicalStats": [
         {
           "id": "fire_damage_+%",
-          "max": 22,
-          "min": 18
+          "max": 23,
+          "min": 19
         }
       ],
       "sourceId": "FireDamagePercent3",
@@ -63785,7 +63785,7 @@
         {
           "id": "fire_damage_+%",
           "max": 28,
-          "min": 23
+          "min": 24
         }
       ],
       "sourceId": "FireDamagePercent4",
@@ -63907,8 +63907,8 @@
       "technicalStats": [
         {
           "id": "cold_damage_+%",
-          "max": 12,
-          "min": 8
+          "max": 14,
+          "min": 12
         }
       ],
       "sourceId": "ColdDamagePercent1",
@@ -63948,8 +63948,8 @@
       "technicalStats": [
         {
           "id": "cold_damage_+%",
-          "max": 17,
-          "min": 13
+          "max": 18,
+          "min": 15
         }
       ],
       "sourceId": "ColdDamagePercent2",
@@ -63989,8 +63989,8 @@
       "technicalStats": [
         {
           "id": "cold_damage_+%",
-          "max": 22,
-          "min": 18
+          "max": 23,
+          "min": 19
         }
       ],
       "sourceId": "ColdDamagePercent3",
@@ -64031,7 +64031,7 @@
         {
           "id": "cold_damage_+%",
           "max": 28,
-          "min": 23
+          "min": 24
         }
       ],
       "sourceId": "ColdDamagePercent4",
@@ -64153,8 +64153,8 @@
       "technicalStats": [
         {
           "id": "lightning_damage_+%",
-          "max": 12,
-          "min": 8
+          "max": 14,
+          "min": 12
         }
       ],
       "sourceId": "LightningDamagePercent1",
@@ -64194,8 +64194,8 @@
       "technicalStats": [
         {
           "id": "lightning_damage_+%",
-          "max": 17,
-          "min": 13
+          "max": 18,
+          "min": 15
         }
       ],
       "sourceId": "LightningDamagePercent2",
@@ -64235,8 +64235,8 @@
       "technicalStats": [
         {
           "id": "lightning_damage_+%",
-          "max": 22,
-          "min": 18
+          "max": 23,
+          "min": 19
         }
       ],
       "sourceId": "LightningDamagePercent3",
@@ -64277,7 +64277,7 @@
         {
           "id": "lightning_damage_+%",
           "max": 28,
-          "min": 23
+          "min": 24
         }
       ],
       "sourceId": "LightningDamagePercent4",
@@ -64399,8 +64399,8 @@
       "technicalStats": [
         {
           "id": "chaos_damage_+%",
-          "max": 12,
-          "min": 8
+          "max": 14,
+          "min": 12
         }
       ],
       "sourceId": "ChaosDamagePercent1",
@@ -64440,8 +64440,8 @@
       "technicalStats": [
         {
           "id": "chaos_damage_+%",
-          "max": 17,
-          "min": 13
+          "max": 18,
+          "min": 15
         }
       ],
       "sourceId": "ChaosDamagePercent2",
@@ -64481,8 +64481,8 @@
       "technicalStats": [
         {
           "id": "chaos_damage_+%",
-          "max": 22,
-          "min": 18
+          "max": 23,
+          "min": 19
         }
       ],
       "sourceId": "ChaosDamagePercent3",
@@ -64523,7 +64523,7 @@
         {
           "id": "chaos_damage_+%",
           "max": 28,
-          "min": 23
+          "min": 24
         }
       ],
       "sourceId": "ChaosDamagePercent4",
