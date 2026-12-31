@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T11:55:21.448Z",
+  "generatedAt": "2026-12-31T12:22:39.426Z",
   "status": "poe2db-app-adapter-ready",
   "deprecatedSource": "generated/app-data is retained but no longer referenced by the application",
   "counts": {
@@ -23,7 +23,7 @@
       "sha256": "b9a2341bfc8ee411e9232839c3d7eeabc88c9411ed8f368e052619db0a75959f"
     },
     "quality-report.json": {
-      "sha256": "7b70af4bfc819853b34b7d42f193bc6d5b530b2e8a7dee9517146f1dc0f9b6dd"
+      "sha256": "ab0a307c5f7cb14f7f04ad7bb977051ffc0eeffce56541f5fca11c6a24068865"
     },
     "pools/spears.json": {
       "sha256": "61ac1ffd299384af75d2118a672a41ad9611ec34bb910b3085067d30ef2ae899"
@@ -110,7 +110,7 @@
       "sha256": "49ddaee6518c1a8f12ba63388db4ab2634276f151513b72bffcd1aea5cee350d"
     },
     "affix-groups.json": {
-      "sha256": "93f945ae99d75bc5e07cbc958d451ec30d5227dd32540fac43d4d597e91d7eae"
+      "sha256": "b9eb51db2bd750429ee9ca85814956cae52e5a7189ec3d7c7e11cf04e94912f5"
     }
   }
 }
